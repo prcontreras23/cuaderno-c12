@@ -1,0 +1,80 @@
+PAGE /users/program/v3/cir/comparative-efforts
+TITLE Comparative Competitive Efforts — Year 11 — Asia-Pacific y Latin America
+CAPTURA 2026-12-01 (solo lectura). Columnas: A | B | C | D | E | F | Industry Average | Co. A vs Ind. Avg.
+
+# ASIA-PACIFIC
+## INTERNET SEGMENT
+Retail Price ($ per unit) | 67.00 | 67.00 | 67.00 | 67.00 | 120.00 | 67.00 | 75.83 | -11.6%
+Search Engine Advertising ($000s) | 4,000 | 4,000 | 4,000 | 4,000 | 4,000 | 4,000 | 4,000 | 0%
+Free Shipping | No | No | No | No | No | No | None | Near Avg
+S/Q Rating (1 to 10 stars) | 4.7 | 4.0 | 2.6 | 4.0 | 4.2 | 4.5 | 4.0 | +17.5%
+Model Availability | 200 | 200 | 296 | 200 | 200 | 200 | 216 | -7.4%
+Brand Advertising ($000s) | 8,000 | 8,000 | 8,000 | 8,000 | 8,000 | 8,000 | 8,000 | 0%
+Celebrity Appeal | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0%
+Brand Reputation (prior-year image) | 70 | 70 | 70 | 70 | 70 | 70 | 70 | 0%
+Online Orders (000s of pairs) | 281 | 268 | 359 | 268 | 60 | 276 | 252 | +11.5%
+Pairs Sold (000s of pairs) | 281 | 268 | 359 | 268 | 60 | 276 | 252 | +11.5%
+Market Share (%) | 18.6% | 17.7% | 23.7% | 17.7% | 4.0% | 18.3% | 16.7% | +1.9 pts.
+## WHOLESALE SEGMENT
+Wholesale Price ($ per pair) | 48.00 | 48.00 | 53.00 | 48.00 | 80.00 | 70.00 | 57.83 | -17.0%
+S/Q Rating (1 to 10 stars) | 4.7 | 4.0 | 2.6 | 4.0 | 4.2 | 4.5 | 4.0 | +17.5%
+Model Availability | 200 | 200 | 296 | 200 | 200 | 200 | 216 | -7.4%
+Brand Advertising ($000s) | 8,000 | 8,000 | 8,000 | 8,000 | 8,000 | 8,000 | 8,000 | 0%
+Rebate Offer ($ per pair) | 5.00 | 5.00 | 5.00 | 5.00 | 5.00 | 5.00 | 5.00 | 0%
+Delivery Time (weeks) | 3 | 3 | 3 | 3 | 2 | 3 | 2.8 | +7.1%
+Retailer Support ($ per outlet) | 2,750 | 2,750 | 2,750 | 2,750 | 2,750 | 2,750 | 2,750 | 0%
+Retailer Outlets | 700 | 700 | 700 | 700 | 700 | 700 | 700 | 0%
+Celebrity Appeal | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0%
+Brand Reputation (prior-year image) | 70 | 70 | 70 | 70 | 70 | 70 | 70 | 0%
+Pairs Demanded (000s of pairs) | 1,652 | 1,593 | 1,650 | 1,593 | 534 | 755 | 1,296 | +27.5%
+Gained / Lost (due to stockouts) | -369 | -303 | -1,004 | -309 | +987 | +264 | -122 |
+Pairs Sold (000s of pairs) | 1,283 | 1,290 | 646 | 1,284 | 1,521 | 1,019 | 1,174 | +9.3%
+Market Share (%) | 18.2% | 18.3% | 9.2% | 18.2% | 21.6% | 14.5% | 16.7% | +1.5 pts.
+## PRIVATE-LABEL SEGMENT (Total: Demand 1,356 | Offered 2,290 | Sold 1,257)
+Offer Price (maximum = $47.83) | 32.00 | 32.00 | 32.00 | 32.00 | 32.00 | 32.00
+S/Q Rating (minimum = 3.0 stars) | 3.5 | 3.1 | 3.1 | 3.1 | 3.1 | 3.5
+Pairs Offered / Available (000s) | 203 | 202 | 1,283 | 200 | 200 | 202
+Pairs Sold (000s) | 203 | 202 | 452 | 200 | 200 | 0
+Market Share (%) | 15.0% | 14.9% | 33.3% | 14.7% | 14.7% | 0.0%
+Regla observada: tope de 33.3% de cuota por proveedor en marca privada.
+## Datos de los gráficos (Product Line Breadth | P/SQ Rating | Market Share)
+Internet — A 200 | 314.9 | 0.186 ; B 200 | 268 | 0.177 ; C 295.7 | 174.2 | 0.237 ; D 200 | 268 | 0.177 ; E 200 | 504 | 0.040 ; F 200 | 301.5 | 0.183
+Wholesale — A 200 | 225.6 | 0.182 ; B 200 | 192 | 0.183 ; C 295.7 | 137.8 | 0.092 ; D 200 | 192 | 0.182 ; E 200 | 336 | 0.216 ; F 200 | 315 | 0.145
+
+# LATIN AMERICA
+## INTERNET SEGMENT
+Retail Price ($ per unit) | 72.00 | 72.00 | 130.00 | 72.00 | 120.00 | 72.00 | 89.67 | -19.7%
+Search Engine Advertising ($000s) | 4,000 | 4,000 | 4,000 | 4,000 | 4,000 | 4,000 | 4,000 | 0%
+Free Shipping | No | No | No | No | No | No | None | Near Avg
+S/Q Rating (1 to 10 stars) | 4.7 | 4.0 | 4.8 | 4.0 | 4.0 | 4.5 | 4.3 | +9.3%
+Model Availability | 200 | 200 | 106 | 200 | 200 | 200 | 184 | +8.7%
+Brand Advertising ($000s) | 7,500 | 7,500 | 7,500 | 7,500 | 7,500 | 7,500 | 7,500 | 0%
+Celebrity Appeal | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0%
+Brand Reputation (prior-year image) | 70 | 70 | 70 | 70 | 70 | 70 | 70 | 0%
+Online Orders (000s of pairs) | 326 | 316 | 48 | 316 | 93 | 323 | 237 | +37.6%
+Pairs Sold (000s of pairs) | 326 | 316 | 48 | 316 | 93 | 323 | 237 | +37.6%
+Market Share (%) | 22.9% | 22.2% | 3.4% | 22.2% | 6.5% | 22.7% | 16.7% | +6.2 pts.
+## WHOLESALE SEGMENT
+Wholesale Price ($ per pair) | 53.00 | 53.00 | 75.00 | 53.00 | 80.00 | 53.00 | 61.17 | -13.4%
+S/Q Rating (1 to 10 stars) | 4.7 | 4.0 | 4.8 | 4.0 | 4.0 | 4.5 | 4.3 | +9.3%
+Model Availability | 200 | 200 | 106 | 200 | 200 | 200 | 184 | +8.7%
+Brand Advertising ($000s) | 7,500 | 7,500 | 7,500 | 7,500 | 7,500 | 7,500 | 7,500 | 0%
+Rebate Offer ($ per pair) | 5.00 | 5.00 | 5.00 | 5.00 | 5.00 | 5.00 | 5.00 | 0%
+Delivery Time (weeks) | 3 | 3 | 3 | 3 | 2 | 3 | 2.8 | +7.1%
+Retailer Support ($ per outlet) | 2,750 | 2,750 | 2,750 | 2,750 | 2,750 | 2,750 | 2,750 | 0%
+Retailer Outlets | 700 | 700 | 700 | 700 | 700 | 700 | 700 | 0%
+Celebrity Appeal | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0%
+Brand Reputation (prior-year image) | 70 | 70 | 70 | 70 | 70 | 70 | 70 | 0%
+Pairs Demanded (000s of pairs) | 1,647 | 1,603 | 592 | 1,603 | 673 | 1,634 | 1,292 | +27.5%
+Gained / Lost (due to stockouts) | -409 | -361 | +130 | -275 | +798 | -671 | -131 |
+Pairs Sold (000s of pairs) | 1,238 | 1,242 | 722 | 1,328 | 1,471 | 963 | 1,161 | +6.6%
+Market Share (%) | 17.8% | 17.8% | 10.4% | 19.1% | 21.1% | 13.8% | 16.7% | +1.1 pts.
+## PRIVATE-LABEL SEGMENT (Total: Demand 1,356 | Offered 2,267 | Sold 1,257)
+Offer Price (maximum = $51.17) | 37.00 | 37.00 | 37.00 | 37.00 | 37.00 | 37.00
+S/Q Rating (minimum = 3.0 stars) | 3.5 | 3.1 | 3.1 | 3.1 | 3.1 | 3.5
+Pairs Offered / Available (000s) | 203 | 202 | 1,260 | 200 | 200 | 202
+Pairs Sold (000s) | 203 | 202 | 452 | 200 | 200 | 0
+Market Share (%) | 15.0% | 14.9% | 33.3% | 14.7% | 14.7% | 0.0%
+## Datos de los gráficos (Product Line Breadth | P/SQ Rating | Market Share)
+Internet — A 200 | 338.4 | 0.229 ; B 200 | 288 | 0.222 ; C 105.7 | 624 | 0.034 ; D 200 | 288 | 0.222 ; E 200 | 480 | 0.065 ; F 200 | 324 | 0.227
+Wholesale — A 200 | 249.1 | 0.178 ; B 200 | 212 | 0.178 ; C 105.7 | 360 | 0.104 ; D 200 | 212 | 0.191 ; E 200 | 320 | 0.211 ; F 200 | 238.5 | 0.138

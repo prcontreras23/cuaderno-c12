@@ -1,0 +1,42 @@
+PAGE /users/program/v3/decisions/private-label
+TITLE Private-Label Operations - BSG Decisions & Reports
+CAPTURA 2026-12-01 (solo lectura, decisiones guardadas a esa fecha)
+COUNTS sel 12 inp 20 tables 6 outside 0
+LISTS (rangos abreviados: inicio..fin paso)
+L1: 0..100 paso 2
+L2: 0..50 paso 2
+L3: No ; Yes
+ROWS
+## Proposed Private-Label Production Decision Entries Table
+<3>Proposed Private-Label Production | North America Facility | Europe-Africa Facility | Asia-Pacific Facility | Latin America Facility
+Private-Label Specs | Materials | Standard Materials % | 84 % | 0 % | 74 % | 0 %
+Superior materials % | [sel L1 -> 16] % | [sel L1 -> 0 dis] % | [sel L1 -> 26] % | [sel L1 -> 0 dis] %
+<2>Number of Models / Styles (global requirement) | 100 models | 0 models | 100 models | 0 models
+<2>Enhanced Styling / Features ($000s per model) | $ [sel L2 -> 6] k/model | $ [sel L2 -> 0 dis] k/model | $ [sel L2 -> 12] k/model | $ [sel L2 -> 0 dis] k/model
+S/Q Rating of Private-Label Pairs to be Produced Global Minimum = 3.3★ | 3.4★ | 0.0★ | 3.6★ | 0.0★
+<2>Production Capability Available for Private-Label (000s) | 767 pairs | 0 pairs | 551 pairs | 0 pairs
+Private-Label Pairs to be Produced and Shipped to: (before rejects) | North America Warehouse | [in text -> 215] | [in text -> 0 dis] | [in text -> 0] | [in text -> 0 dis]
+Europe-Africa Warehouse | [in text -> 215] | [in text -> 0 dis] | [in text -> 0] | [in text -> 0 dis]
+Asia-Pacific Warehouse | [in text -> 0] | [in text -> 0 dis] | [in text -> 222] | [in text -> 0 dis]
+Latin America Warehouse | [in text -> 0] | [in text -> 0 dis] | [in text -> 222] | [in text -> 0 dis]
+Proposed Total Production of Private-Label Pairs (000s) | Regular Time | 0 pairs | 0 pairs | 0 pairs | 0 pairs
+Overtime | 430 | 0 | 444 | 0
+Pairs Rejected | 26 (6.0%) | 0 (0.0%) | 38 (8.6%) | 0 (0.0%)
+Net Private-Label Production | 404 pairs | 0 pairs | 406 pairs | 0 pairs
+<2>Projected Cost of Private-Label Pairs to be Produced | $ 27.72 per pair | $ 0.00 per pair | $ 24.00 per pair | $ 0.00 per pair
+## Private-Label Contract Offers Decision Entries Table
+<2>Private-Label Contract Offers | North America Market | Europe-Africa Market | Asia-Pacific Market | Latin America Market
+Private-Label Demand (projected total regional demand assuming normal competitive conditions – FIR page 4) | 1,476 pairs | 1,476 pairs | 1,530 pairs | 1,530 pairs
+Pairs Offered for Sale (to be produced and shipped if offer is accepted) | 202 pairs | 202 pairs | 203 pairs | 203 pairs
+Price Offer (must be at least $10.00 below the Y12 regional average wholesale price) | $ [in text -> 32.00] | $ [in text -> 37.00] | $ [in text -> 32.00] | $ [in text -> 37.00]
+<2>Projected Private-Label Market Share (if offer is accepted) | 13.7% | 13.7% | 13.3% | 13.3%
+## Revenue, Cost, and Margin Projections Table
+<2>Revenue, Cost, and Margin Projections | $000s | $/unit | $000s | $/unit | $000s | $/unit | $000s | $/unit
+Gross Private-Label Revenues | 6,464 | 32.00 | 7,474 | 37.00 | 6,496 | 32.00 | 7,511 | 37.00
+± Exchange Rate Adjustments | 0 | 0.00 | -20 | -0.10 | 0 | 0.00 | 0 | 0.00
+Net Private-Label Revenues | 6,464 | 32.00 | 7,454 | 36.90 | 6,496 | 32.00 | 7,511 | 37.00
+Production Cost | 5,599 | 27.72 | 5,599 | 27.72 | 4,872 | 24.00 | 4,872 | 24.00
+± Exchange Rate Adjustments | 0 | 0.00 | 15 | 0.07 | 0 | 0.00 | -1 | 0.00
+Freight / Packaging / Tariffs | 404 | 2.00 | 1,818 | 9.00 | 406 | 2.00 | 2,639 | 13.00
+Margin Over Direct Costs | 461 | 2.28 | 22 | 0.11 | 1,218 | 6.00 | 1 | 0.00
+Incorporate the projected outcomes for this region into Y12 projections? | [sel L3 -> Yes] N.A. | [sel L3 -> Yes] E-A | [sel L3 -> Yes] A-P | [sel L3 -> Yes] L.A.

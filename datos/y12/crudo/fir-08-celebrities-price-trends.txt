@@ -1,0 +1,35 @@
+PAGE /users/program/v3/fir/page8
+TITLE Footwear Industry Report — Year 11 (Industry 60) — Celebrities and Price Trends
+CAPTURA 2026-12-01 (solo lectura)
+
+## Celebrity Endorsements
+Celebrity | Year 12 Contract Holder | No. of Offers | Highest Offer | 2nd Highest | 3rd Highest
+Harry Kane | C Company | 1 | 2,000 (C) | 0 | 0
+Juan Soto | C Company | 3 | 5,000 (C) | 3,500 (F) | 500 (E)
+Kylian Mbappé | E Company | 2 | 1,000 (E) | 1,000 (C) | 0
+Bruno Mars | [unsigned] | 0 | 0 | 0 | 0
+Yordan Alvarez | [unsigned] | 0 | 0 | 0 | 0
+Luka Dončić | F Company | 3 | 1,500 (F) | 1,000 (C) | 500 (E)
+Skatelyn Park | [unsigned] | 0 | 0 | 0 | 0
+Lionel Messi | E Company | 2 | 1,000 (E) | 1,000 (C) | 0
+
+## Consumer Appeal by region (Year 12)
+Co. | N.A. | E-A | A-P | L.A.
+A | 0 | 0 | 0 | 0
+B | 0 | 0 | 0 | 0
+C | 185 | 135 | 125 | 115
+D | 0 | 0 | 0 | 0
+E | 145 | 170 | 125 | 145
+F | 60 | 45 | 100 | 65
+Avg. | 65 | 58 | 58 | 54
+
+## Pricing and S/Q Rating Trends (promedios de la industria)
+Region | Year | Internet Price | Wholesale Price | S/Q
+North America | 10 | 67 | 48 | 4
+North America | 11 | 95.17 | 60.67 | 4.5
+Europe-Africa | 10 | 72 | 53 | 4
+Europe-Africa | 11 | 84.17 | 60.83 | 4.3
+Asia-Pacific | 10 | 67 | 48 | 4
+Asia-Pacific | 11 | 75.83 | 57.83 | 4
+Latin America | 10 | 72 | 53 | 4
+Latin America | 11 | 89.67 | 61.17 | 4.3

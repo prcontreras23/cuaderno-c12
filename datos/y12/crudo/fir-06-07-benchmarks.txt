@@ -1,0 +1,82 @@
+PAGES /users/program/v3/fir/page6 y /fir/page7
+TITLE Footwear Industry Report — Year 11 (Industry 60)
+CAPTURA 2026-12-01 (solo lectura). Columnas: Industry 60 Low | Average | High | Company A.
+Europe-Africa y Latin America no tienen planta en ninguna empresa: sin datos de producción (Company A = 0).
+
+## Page 6 — Production Benchmarks
+### North America
+Percentage of New Production Equipment | 100% | 100% | 100% | 100%
+Total Regular Compensation ($ / worker / year) | 41,680 | 42,725 | 44,377 | 41,680
+Workforce Productivity (pairs / worker / year) | 4,965 | 5,023 | 5,144 | 4,965
+Production Labor Cost ($ per pair after rejects) | 8.70 | 8.83 | 9.15 | 8.72
+Supervisory Compensation ($ / supervisor / year) | 60,000 | 60,700 | 63,000 | 63,000
+Superior Materials Usage | 32% | 39% | 60% | 40%
+TQM/6-Sigma Current ($/pair produced) | 1.00 | 1.15 | 1.50 | 1.40
+TQM/6-Sigma Cumulative ($000s) | 4,463 | 5,166 | 6,600 | 6,248
+Total Production Cost ($ per pair produced) | 24.23 | 24.85 | 25.55 | 25.55
+Reject Rate | 5.5% | 6.4% | 7.0% | 6.1%
+Cost Per S/Q Star (total production cost per pair ÷ S/Q rating) | 4.91 | 5.60 | 6.15 | 4.91
+
+### Asia-Pacific
+Percentage of New Production Equipment | 0% | 0% | 0% | 0%
+Total Regular Compensation ($ / worker / year) | 14,889 | 15,753 | 16,814 | 16,773
+Workforce Productivity (pairs / worker / year) | 3,051 | 3,419 | 3,528 | 3,528
+Production Labor Cost ($ per pair after rejects) | 4.40 | 4.74 | 5.03 | 4.93
+Supervisory Compensation ($ / supervisor / year) | 25,000 | 25,208 | 26,250 | 26,250
+Superior Materials Usage | 20% | 47% | 60% | 40%
+TQM/6-Sigma Current ($/pair produced) | 0.67 | 1.01 | 1.40 | 1.40
+TQM/6-Sigma Cumulative ($000s) | 2,007 | 4,306 | 6,570 | 6,570
+Total Production Cost ($ per pair produced) | 21.57 | 22.84 | 25.93 | 21.83
+Reject Rate | 8.8% | 9.9% | 11.7% | 8.8%
+Cost Per S/Q Star | 4.64 | 6.07 | 10.37 | 4.64
+
+## Page 7 — Operating Benchmarks (Branded)
+### North America
+Distribution and Warehouse Costs ($ per pair available for sale) | 3.08 | 5.69 | 6.60 | 6.60
+Cost of Branded Pairs Sold (production, freight, x-rate cost adjustment) | 25.22 | 25.83 | 26.51 | 26.51
+Internet — Marketing Expenses ($ per pair sold) | 16.24 | 229.25 | 1,239.60 | 16.25
+Internet — Operating Profit ($ per pair sold) | -1,088.40 | -162.62 | 24.07 | 21.84
+Internet — Operating Profit Margin | -565.1% | -72.7% | 29.2% | 27.5%
+Wholesale — Marketing Expenses ($ per pair sold) | 7.61 | 9.59 | 17.70 | 8.17
+Wholesale — Operating Profit ($ per pair sold) | 7.41 | 18.98 | 49.54 | 7.41
+Wholesale — Operating Profit Margin | 15.4% | 27.2% | 49.5% | 15.4%
+
+### Europe-Africa
+Distribution and Warehouse Costs | 11.44 | 13.04 | 13.44 | 13.36
+Cost of Branded Pairs Sold | 29.61 | 31.61 | 33.32 | 32.19
+Internet — Marketing Expenses | 18.82 | 49.44 | 199.76 | 18.82
+Internet — Operating Profit | -82.93 | 0.41 | 19.83 | 18.52
+Internet — Operating Profit Margin | -51.0% | 8.5% | 23.5% | 21.9%
+Wholesale — Marketing Expenses | 8.60 | 8.84 | 9.18 | 8.69
+Wholesale — Operating Profit | 4.40 | 14.08 | 54.08 | 6.05
+Wholesale — Operating Profit Margin | 8.3% | 18.6% | 54.1% | 11.4%
+
+### Asia-Pacific
+Distribution and Warehouse Costs | 5.54 | 7.01 | 8.83 | 6.79
+Cost of Branded Pairs Sold | 22.56 | 23.77 | 26.72 | 22.82
+Internet — Marketing Expenses | 23.37 | 35.21 | 90.90 | 23.44
+Internet — Operating Profit | 2.87 | 13.91 | 18.10 | 18.10
+Internet — Operating Profit Margin | 2.2% | 17.3% | 22.8% | 22.8%
+Wholesale — Marketing Expenses | 8.61 | 9.66 | 12.94 | 8.61
+Wholesale — Operating Profit | 5.72 | 17.64 | 41.06 | 10.15
+Wholesale — Operating Profit Margin | 10.8% | 27.8% | 51.3% | 21.1%
+
+### Latin America
+Distribution and Warehouse Costs | 16.42 | 17.49 | 18.31 | 17.75
+Cost of Branded Pairs Sold | 33.82 | 35.29 | 36.86 | 33.82
+Internet — Marketing Expenses | 20.59 | 42.28 | 109.17 | 20.59
+Internet — Operating Profit | -19.96 | 9.11 | 20.72 | 14.95
+Internet — Operating Profit Margin | -14.0% | 10.9% | 17.7% | 17.7%
+Wholesale — Marketing Expenses | 8.01 | 9.64 | 14.41 | 8.35
+Wholesale — Operating Profit | 0.64 | 9.42 | 28.37 | 4.38
+Wholesale — Operating Profit Margin | 1.2% | 13.3% | 35.5% | 8.3%
+
+## Page 7 — Private-Label Operating Benchmarks
+North America — Cost Per Pair Sold (production, freight, tariffs, x-rates) | 28.10 | 28.32 | 28.58 | 28.58
+North America — Margin Over Direct Cost ($ per pair sold) | +2.42 | +2.68 | +2.90 | +2.42
+Europe-Africa — Cost Per Pair Sold | 35.10 | 35.32 | 35.58 | 35.58
+Europe-Africa — Margin Over Direct Cost | +0.42 | +0.68 | +0.90 | +0.42
+Asia-Pacific — Cost Per Pair Sold | 24.37 | 24.82 | 25.59 | 25.04
+Asia-Pacific — Margin Over Direct Cost | +5.06 | +6.11 | +6.63 | +5.96
+Latin America — Cost Per Pair Sold | 33.94 | 35.29 | 36.04 | 36.04
+Latin America — Margin Over Direct Cost | -0.04 | +0.65 | +1.75 | -0.04

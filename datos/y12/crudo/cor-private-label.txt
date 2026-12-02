@@ -1,0 +1,41 @@
+PAGE /users/program/v3/cor/private-label
+TITLE Company Operating Reports — Company A — Year 11 — Private-Label Operations
+CAPTURA 2026-12-01 (solo lectura). Regiones: North America | Europe-Africa | Asia-Pacific | Latin America | Total
+NOTA: la página /cor/branded-market repite el contenido de /cor/income (ya guardado en cor-income-balance-cashflow.txt).
+
+## Contract Offers
+Offer Price ($ per pair) | 32.00 | 37.00 | 32.00 | 37.00
+Pairs Offered (000s) | 202 | 202 | 203 | 203 | 810
+S/Q Rating | 3.4 | 3.4 | 3.5 | 3.5
+Number of Models | 100 | 100 | 100 | 100
+Offer Accepted / Declined | Accepted | Accepted | Accepted | Accepted
+Pairs Produced / Sold (000s) | 202 | 202 | 203 | 203 | 810
+
+## Production and Shipping ($000s | $/Pair) — plantas North America | Asia-Pacific | Total
+Materials Costs | 3,006 | 7.44 | 3,402 | 8.40 | 6,408 | 7.92
+Labor Costs | 4,954 | 12.26 | 2,637 | 6.51 | 7,591 | 9.38
+Best Practices Training | 77 | 0.19 | 108 | 0.27 | 185 | 0.23
+Supervisory Costs | 97 | 0.24 | 57 | 0.14 | 154 | 0.19
+Enhanced Styling / Features | 600 | 1.49 | 1,200 | 2.96 | 1,800 | 2.22
+TQM/6-Sigma Program | 602 | 1.49 | 622 | 1.54 | 1,224 | 1.51
+Production Run Setup | 500 | 1.24 | 500 | 1.23 | 1,000 | 1.24
+Facilities Maintenance | 309 | 0.76 | 394 | 0.97 | 703 | 0.87
+Depreciation Expense | 998 | 2.47 | 818 | 2.02 | 1,816 | 2.24
+Total Production Costs | 11,143 | 27.58 | 9,738 | 24.04 | 20,881 | 25.81
+Regular-Time Pairs (000s) | 0 | 0 | 0
+Overtime Pairs | 430 | 444 | 874
+Rejected Pairs | –26 (6.0%) | –39 (8.7%) | –65 (7.4%)
+Net Production | 404 | 405 | 809
+Shipments: N.A. plant → N.A. Warehouse 202, E-A Warehouse 202 ; A-P plant → A-P Warehouse 203, L.A. Warehouse 203
+(Observado: la marca privada se produjo toda en horas extra, por eso su mano de obra por par es más cara: 12.26 vs. 8.97 en N.A.)
+
+## Revenues / Costs / Margins ($000s | $/Pair)
+Gross Private-Label Revenues | 6,464 | 32.00 | 7,474 | 37.00 | 6,496 | 32.00 | 7,511 | 37.00 | 27,945 | 34.50
+± Exchange Rate Adjustments | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00
+Net Private-Label Revenues | 6,464 | 32.00 | 7,474 | 37.00 | 6,496 | 32.00 | 7,511 | 37.00 | 27,945 | 34.50
+Production Costs | 5,571 | 27.58 | 5,571 | 27.58 | 4,880 | 24.04 | 4,880 | 24.04 | 20,902 | 25.80
+± Exchange Rate Adjustments | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00
+Freight | 202 | 1.00 | 404 | 2.00 | 203 | 1.00 | 406 | 2.00 | 1,215 | 1.50
+Import Tariffs | 0 | 0.00 | 1,212 | 6.00 | 0 | 0.00 | 2,030 | 10.00 | 3,242 | 4.00
+Packaging / Shipping | 202 | 1.00 | 202 | 1.00 | 203 | 1.00 | 203 | 1.00 | 810 | 1.00
+Margin Over Direct Costs | 489 | 2.42 | 85 | 0.42 | 1,210 | 5.96 | -8 | -0.04 | 1,776 | 2.19

@@ -1,0 +1,45 @@
+PAGES /users/program/v3/fir/page3 y /fir/page3b
+TITLE Footwear Industry Report — Year 11 (Industry 60)
+CAPTURA 2026-12-01 (solo lectura)
+
+## Page 3 — Key Performance Measures (concluded)
+Expectativas por año:
+Credit Rating: Y11 B+ | Y12 B+ | Y13 B+ | Y14 A– | Y15 A– | Y16 A– | Y17 A | Y18 A | Y19 A | Y20 A
+Image Rating: Y11 70 | Y12 72 | Y13 72 | Y14 75 | Y15 75 | Y16 77 | Y17 77 | Y18 80 | Y19 80 | Y20 80
+
+### Credit Rating (Y11) — puntajes Y11 = G-T-D
+Company | Rating | I.E. | B-I-I
+A | A– | 22 | 18
+B | A– | 22 | 18
+C | A | 23 | 19
+D | A– | 22 | 18
+E | A+ | 24 | 20
+F | A | 23 | 19
+
+### Image Rating (Y11)
+Company | Y11 | Y9-Y11 Average | I.E. | B-I-I
+A | 74 | 74 | 21 | 20
+B | 72 | 72 | 20 | 19
+C | 63 | 63 | 18 | 17
+D | 70 | 70 | 20 | 19
+E | 58 | 58 | 17 | 16
+F | 65 | 65 | 19 | 18
+
+### Corporate Responsibility Award: sin datos en la página.
+
+## Page 3b — Bonus Point Awards
+### Bull's Eye Award (Revenues ±5%; EPS ±5% o ±10¢; Image Rating ±4 puntos)
+Company | Rev. Forecast | Rev. Actual | Var. | EPS Forecast | EPS Actual | Var. | Image Forecast | Image Actual | Var. | Y11 Award | Cumulative
+A | 455,228 | 460,614 | +1.2% | 2.17 | 2.25 | +3.8% | 67 | 74 | +7 pts. | No | 0
+B | 451,459 | 456,403 | +1.1% | 2.23 | 2.30 | +3.1% | 64 | 72 | +8 pts. | No | 0
+C | 386,890 | 454,593 | +17.5% | 1.80 | 3.44 | +91.3% | 56 | 63 | +7 pts. | No | 0
+D | 448,949 | 453,294 | +1.0% | 2.30 | 2.35 | +2.3% | 64 | 70 | +6 pts. | No | 0
+E | 200,351 | 575,709 | +187.4% | 0.34 | 8.40 | (sin %) | 45 | 58 | +13 pts. | No | 0
+F | 421,352 | 440,655 | +4.6% | 1.97 | 2.69 | +36.8% | 61 | 65 | +4 pts. | No | 0
+
+### Trends in Variances Between Projected and Actual Performance (Year 11)
+Industry 60: Largest +858.6% | Average +155.0% | Smallest +3.3%
+Company A Variance: +5.1%
+
+### Leap Frog Award — Y11 Score (sin cambios todavía; Cumulative Awards 0 para todas)
+A 73 | B 72 | C 86 | D 73 | E 105 | F 78

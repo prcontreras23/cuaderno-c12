@@ -1,0 +1,45 @@
+PAGES /users/program/v3/fir/page1 y /fir/page2
+TITLE Footwear Industry Report — Year 11 (Industry 60)
+CAPTURA 2026-12-01 (solo lectura)
+
+## Page 1 — Year 11 Scoreboard (igual al Game-To-Date, porque el Año 11 es el primero puntuado)
+Rank | Company | Investor Expectation Score | Best-In-Industry Score | Weighted Average Score | Bonus Points | Overall G-T-D Score
+1 | E Company | 113 | 96 | 105 | 0 | 105
+2 | C Company | 111 | 60 | 86 | 0 | 86
+3 | F Company | 100 | 55 | 78 | 0 | 78
+4 | A Company | 92 | 53 | 73 | 0 | 73
+4 | D Company | 93 | 53 | 73 | 0 | 73
+6 | B Company | 92 | 52 | 72 | 0 | 72
+
+## Page 2 — Key Performance Measures
+Expectativas del inversionista por año (entre paréntesis en el encabezado de BSG):
+EPS: Y11 2.50 | Y12 3.00 | Y13 3.50 | Y14 4.00 | Y15 4.50 | Y16 5.25 | Y17 6.00 | Y18 7.00 | Y19 8.50 | Y20 10.00
+ROE: Y11 21.0 | Y12 22.0 | Y13 23.0 | Y14 24.0 | Y15 25.0 | Y16 26.0 | Y17 27.0 | Y18 28.0 | Y19 29.0 | Y20 30.0
+Stock Price: Y11 40.00 | Y12 50.00 | Y13 65.00 | Y14 80.00 | Y15 100.00 | Y16 125.00 | Y17 150.00 | Y18 180.00 | Y19 215.00 | Y20 250.00
+
+### Earnings Per Share (Y11) — puntajes Y11 = G-T-D
+Company | EPS Y11 | I.E. | B-I-I
+A | 2.25 | 18 | 5
+B | 2.30 | 18 | 5
+C | 3.44 | 24 | 8
+D | 2.35 | 19 | 6
+E | 8.40 | 24 | 20
+F | 2.69 | 21 | 6
+
+### Return On Equity (Y11)
+Company | ROE Y11 | I.E. | B-I-I
+A | 19.4 | 18 | 7
+B | 19.7 | 19 | 7
+C | 28.1 | 23 | 10
+D | 20.1 | 19 | 7
+E | 57.2 | 24 | 20
+F | 22.7 | 21 | 8
+
+### Stock Price (Y11)
+Company | Price Y11 | I.E. | B-I-I
+A | 25.72 | 13 | 3
+B | 25.34 | 13 | 3
+C | 52.33 | 23 | 6
+D | 25.52 | 13 | 3
+E | 175.36 | 24 | 20
+F | 31.73 | 16 | 4

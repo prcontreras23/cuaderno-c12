@@ -1,0 +1,62 @@
+PAGE /users/program/v3/decisions/finance
+TITLE Finance & Cash Flow - BSG Decisions & Reports
+CAPTURA 2026-12-01 (solo lectura, decisiones guardadas a esa fecha)
+COUNTS sel 2 inp 6 tables 8 outside 0
+LISTS
+L1: None ; #1 $12,000k @ 8.2% ; #2 $69,300k @ 7.7%
+L2: N/A
+ROWS
+## Sources of Additional Cash ($000s)
+1-Year Bank Loan (6.90% interest) | [in text -> 0]
+5-Year Bank Loan (7.40% interest) | [in text -> 0]
+10-Year Bank Loan (7.90% interest) | [in text -> 0]
+Stock Issue (000s of shares at $25.72) Max. share issue in Y12 = 5000k | [in text -> 0]
+<2>Shares of stock outstanding at the beginning of Year 12 | 20,000 k
+## Projected Cash Available in Year 12 Table
+<3>Beginning Cash Balance (carried over from Year 11) | $ 54,793
+Cash Inflows | <2>Receipts from Footwear Sales | 469,815
+Bank Loans | 1-Year | 0
+5-Year | 0
+10-Year | 0
+<2>Stock Issue (0 shares @ $25.72) | 0
+<2>Sale of Used Production Equipment | 0
+<2>Interest on Year 11 Cash Balance | 1,589
+<2>Loan to Cover Overdraft (1-year loan) | 0
+<3>Cash Refund (awarded by instructor) | 0
+<3>Total Cash Available from All Sources | $ 526,197
+## Uses for Excess Cash ($000s)
+Early Repayment of L-T Loans (Balance Sheet Note 8) | #1 [sel L1 -> None] | #2 [sel L2 -> N/A dis]
+Dividend ($/share) Year 11 dividend was $0.00 | [in text -> 0.00]
+Stock Repurchase (000s of shares at $25.72) Max. share repurchase in Y12 = 450 k | [in text -> 0]
+<2>Shares of stock outstanding at the end of Year 12 | 20,000 k
+## Projected Cash Outlays in Year 12 Table
+Cash Outlays | <2>Payments to Materials Suppliers | $ 77,168
+<2>Production Expenses (excluding depreciation) | 106,520
+<2>Distribution and Warehouse Expenses | 92,085
+<2>Marketing and Administrative Expenses | 99,878
+Capital Outlays | Facility Expansion (new space) | 0
+Equipment Purchases | 0
+Equipment Upgrade Options | 0
+Energy Efficiency Initiatives | 0
+Bank Loan Repayment | 1-Year Loans | 0
+5-Year Loans | 0
+10-Year Loans | 15,900
+Interest Payments | Bank Loans | 7,574
+Y11 Overdraft | 0
+<2>Stock Repurchases (0 shares @ $25.72) | 0
+<2>Income Tax Payments | 20,097
+<2>Dividend Payments to Shareholders | 0
+<2>Charitable Contributions | 0
+<2>Cash Fine (assessed by instructor) | 0
+<3>Total Cash Outlays | $ 419,222
+(Ending Cash del panel: 526,197 − 419,222 = 106,975)
+## Other Important Financial Statistics Table
+Other Important Financial Statistics | Last Year | Year 12 (projected)
+Interest Rate Paid on Overdraft Loans | 9.9% | 8.9%
+Interest Rate Received on Cash Balances | 2.9% | 2.9%
+Shareholder Equity (mandated minimum = $100 mil.) | 255.0 mil. | 301.9 mil.
+## Performance on Credit Rating Measures Table
+Performance on Credit Rating Measures | Last Year | Year 12 (projected)
+Interest Coverage Ratio (operating profit ÷ interest exp.) | 8.38 | 12.19
+Debt to Assets Ratio (total debt ÷ total assets) | 0.31 | 0.25
+Risk of Default (based on Y12 default risk ratio of 4.14) | Low | Low

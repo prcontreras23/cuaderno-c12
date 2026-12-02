@@ -1,0 +1,81 @@
+PAGES /users/program/v3/fir/page4 y /fir/page5
+TITLE Footwear Industry Report — Year 11 (Industry 60)
+CAPTURA 2026-12-01 (solo lectura). Las notas de BSG van resumidas en español, no copiadas.
+
+## Page 4 — Industry Overview
+### Materials Prices ($ per pair)
+ | Standard | Superior
+Base Prices of Materials | 6.00 | 12.00
+Price Adjustment — Materials Usage | -0.08 | +0.62
+Price Adjustment — Facilities Utilization | 0 | 0
+Materials Prices in Year 11 | 5.92 | 12.62
+Nota: uso de materiales superiores en la industria 42.6% → superior 5.2% sobre la base, estándar 1.3% bajo la base. Utilización de capacidad 108.9%, sin efecto en precios.
+
+### Footwear Production and Sales (Year 11)
+ | North America | Europe-Africa | Asia-Pacific | Latin America | Average or Total
+Superior Materials Usage | 38% | 0% | 47% | 0% | 43% (sube 1.4 puntos vs. Y10)
+Utilization of Production Capability | 112.5% | 0.0% | 105.3% | 0.0% | 108.9% (baja 5.6 puntos vs. Y10)
+Branded — Pairs Available (000s) | 15,215 | 12,688 | 8,797 | 8,618 | 45,318 (3.0% sobre la demanda Y11)
+Branded — Demand Forecast (000s) | 14,946 | 12,720 | 9,900 | 9,900 | 47,466
+Branded — Demand Actual (000s) | 13,458 | 12,084 | 9,288 | 9,174 | 44,004 (7.3% bajo el pronóstico, por menor intensidad competitiva)
+Branded — Pairs Sold (internet + wholesale) | 13,458 | 12,083 | 8,555 | 8,386 | 42,482
+Stockouts — No. of Companies | 4 | 5 | 4 | 4 |
+Stockouts — Unfilled Orders (000s) | 0 | 0 | 734 | 788 | 1,522
+Private Label — Demand Forecast (000s) | 1,332 | 1,332 | 1,356 | 1,356 | 5,376
+Private Label — Pairs Offered (000s) | 803 | 826 | 2,290 | 2,267 | 6,186 (13.1% sobre la demanda real)
+Private Label — Pairs Sold (000s) | 803 | 803 | 1,257 | 1,257 | 4,120
+
+### Demand Forecast (000s of pairs)
+ | North America | Europe-Africa | Asia-Pacific | Latin America | Global Total
+Branded Y12 | 14,454 | 12,842 | 10,182 | 10,155 | 47,633
+Branded Y13 | 15,319 | 13,613 | 11,203 | 11,173 | 51,308
+Branded Y14 | 16,239 | 14,430 | 12,325 | 12,292 | 55,286
+Private-Label Y12 | 1,476 | 1,476 | 1,530 | 1,530 | 6,012
+Private-Label Y13 | 1,638 | 1,638 | 1,728 | 1,728 | 6,732
+Private-Label Y14 | 1,818 | 1,818 | 1,950 | 1,950 | 7,536
+Nota: crecimiento global esperado 7%–9% anual en Y11–Y15 y 5%–7% en Y16–Y20; varía por región y según la intensidad competitiva.
+
+### Supply / Demand Analysis (000s of pairs)
+Beginning Year 12 Inventory 2,836 + Potential Y12 Production (with OT) 57,600 = Potential Global Supply 60,436
+Branded Demand Forecast 47,633 + Private-Label Demand Forecast 6,012 = Expected Global Demand 53,645
+
+### Facility Space and Production Equipment (000s of pairs)
+Company | Y11 Space N.A. | E-A | A-P | L.A. | New Space (avail. Y12) N.A. | E-A | A-P | L.A. | Total Space Y12 | Y11 Equipment N.A. | E-A | A-P | L.A. | Total
+A | 5,000 | 0 | 6,000 | 0 | 0 | 0 | 0 | 0 | 11,000 | 4,000 | 0 | 4,000 | 0 | 8,000
+B | 5,000 | 0 | 6,000 | 0 | 0 | 0 | 0 | 0 | 11,000 | 4,000 | 0 | 4,000 | 0 | 8,000
+C | 5,000 | 0 | 6,000 | 0 | 0 | 3,000 | 0 | 0 | 14,000 | 4,000 | 0 | 4,000 | 0 | 8,000
+D | 5,000 | 0 | 6,000 | 0 | 0 | 0 | 0 | 0 | 11,000 | 4,000 | 0 | 4,000 | 0 | 8,000
+E | 5,000 | 0 | 6,000 | 0 | 0 | 0 | 0 | 0 | 11,000 | 4,000 | 0 | 4,000 | 0 | 8,000
+F | 5,000 | 0 | 6,000 | 0 | 0 | 0 | 0 | 0 | 11,000 | 4,000 | 0 | 4,000 | 0 | 8,000
+Total | 30,000 | 0 | 36,000 | 0 | 0 | 3,000 | 0 | 0 | 69,000 | 24,000 | 0 | 24,000 | 0 | 48,000
+
+## Page 5 — Financial Statistics (Year 11, $000s)
+### Income Statement Data
+Company | Internet | Wholesale | P-label | Total Net Sales | Cost of Pairs Sold | Warehouse Exp. | Marketing Exp. | Admin Exp. | Operating Profit | Interest Exp (Inc) | Income Taxes | Net Profit
+A | 123,069 | 309,600 | 27,945 | 460,614 | 245,571 | 46,145 | 80,743 | 15,150 | 73,005 | 8,708 | 19,289 | 45,008
+B | 116,703 | 311,893 | 27,807 | 456,403 | 240,815 | 45,304 | 80,834 | 15,152 | 74,298 | 8,708 | 19,677 | 45,913
+C | 77,039 | 346,536 | 31,018 | 454,593 | 216,486 | 36,778 | 78,915 | 15,550 | 106,864 | 8,708 | 29,447 | 68,709
+D | 114,908 | 310,786 | 27,600 | 453,294 | 236,774 | 44,754 | 80,796 | 15,148 | 75,822 | 8,708 | 20,134 | 46,980
+E | 25,949 | 522,160 | 27,600 | 575,709 | 198,375 | 28,711 | 84,668 | 15,151 | 248,804 | 8,708 | 72,029 | 168,067
+F | 120,625 | 320,030 | 0 | 440,655 | 215,811 | 43,991 | 80,118 | 15,150 | 85,585 | 8,708 | 23,063 | 53,814
+Average | 96,382 | 353,501 | 23,662 | 473,545 | 225,639 | 40,947 | 81,012 | 15,217 | 110,730 | 8,708 | 30,607 | 71,415
+
+### Selected Balance Sheet Data
+Company | Cash On Hand | Current Assets | Fixed Assets | Total Assets | Current Liabilities | Long-Term Loans | Total Liabilities | Beginning Equity | Stock Sale (Purchase) | Earnings Retained | Ending Equity
+A | 54,793 | 145,945 | 225,700 | 371,645 | 35,308 | 81,300 | 116,608 | 210,000 | 0 | 45,008 | 255,037
+B | 55,702 | 147,286 | 225,700 | 372,986 | 35,764 | 81,300 | 117,064 | 210,000 | 0 | 45,913 | 255,922
+C | 0 | 98,336 | 296,100 | 394,436 | 34,407 | 81,300 | 115,707 | 210,000 | 0 | 68,709 | 278,729
+D | 57,184 | 148,351 | 225,700 | 374,051 | 35,764 | 81,300 | 117,064 | 210,000 | 0 | 46,980 | 256,987
+E | 85,585 | 269,864 | 225,700 | 495,564 | 36,191 | 81,300 | 117,491 | 210,000 | 0 | 168,067 | 378,073
+F | 66,783 | 153,246 | 225,700 | 378,946 | 33,823 | 81,300 | 115,123 | 210,000 | 0 | 53,814 | 263,823
+Average | 53,341 | 160,505 | 237,433 | 397,938 | 35,210 | 81,300 | 116,510 | 210,000 | 0 | 71,415 | 281,429
+
+### Selected Financial Statistics
+Company | Gross Profit Margin | Operating Profit Margin | Net Profit Margin | Div. Per Share | Total Div. Payment | Payout | Interest Coverage Ratio | Debt to Assets Ratio | Default Risk Ratio | Risk of Default | Current Ratio | Days of Inventory | Shares Outstanding (000s)
+A | 46.7% | 15.8% | 9.8% | 0.00 | 0 | 0.0% | 8.38 | 0.31 | 4.03 | Low | 4.13 | 11 days | 20,000
+B | 47.2% | 16.3% | 10.1% | 0.00 | 0 | 0.0% | 8.53 | 0.31 | 4.08 | Low | 4.12 | 11 days | 20,000
+C | 52.4% | 23.5% | 15.1% | 0.00 | 0 | 0.0% | 12.27 | 0.29 | 5.52 | Low | 2.86 | 7 days | 20,000
+D | 47.8% | 16.7% | 10.4% | 0.00 | 0 | 0.0% | 8.71 | 0.31 | 4.15 | Low | 4.15 | 11 days | 20,000
+E | 65.5% | 43.2% | 29.2% | 0.00 | 0 | 0.0% | 28.57 | 0.24 | 11.77 | Low | 7.46 | 108 days | 20,000
+F | 51.0% | 19.4% | 12.2% | 0.00 | 0 | 0.0% | 9.83 | 0.30 | 4.58 | Low | 4.53 | 11 days | 20,000
+Average | 52.4% | 23.4% | 15.1% | 0.00 | 0 | 0.0% | 12.72 | 0.29 | 5.69 | | 4.54 | 27 days | 20,000

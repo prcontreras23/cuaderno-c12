@@ -1,0 +1,46 @@
+PAGE /users/program/v3/decisions/production-equipment
+TITLE Production Facilities - BSG Decisions & Reports
+CAPTURA 2026-12-01 (solo lectura, decisiones guardadas a esa fecha)
+COUNTS sel 32 inp 0 tables 4 outside 0
+LISTS
+L2: 0
+L1: 0 ; 250 ; 500 ; 750 ; 1000
+L3: 0 ; 250 ; 500 ; 750 ; 1000 ; 1250 ; 1500 ; 1750 ; 2000
+L4: 0 ; 250 ; 500 ; 750 ; 1000 ; 1250 ; 1500 ; 1750 ; 2000 ; 2250 ; 2500 ; 2750 ; 3000 ; 3250 ; 3500 ; 3750 ; 4000
+L5: No ; Yes
+L6: 0 ; 1000 ; 2000 ; 3000 ; 4000 ; 5000
+NOTA: L1/L3 (compra) llegan hasta el espacio libre de la planta (N.A. 1,000; A-P 2,000); L4 (venta) hasta el equipo instalado (4,000). Son listas que dependen del estado.
+ROWS
+## Equipment for Footwear Production Decision Entries Table
+<2>Equipment for Footwear Production | North America Facility | Europe-Africa Facility | Asia-Pacific Facility | Latin America Facility
+<2>Space Available for Footwear Production Equipment in Y12 | 5,000 pairs | 0 pairs | 6,000 pairs | 0 pairs
+<2>Production Equipment in Place at Beginning of Y12 (000s) | 4,000 pairs | 0 pairs | 4,000 pairs | 0 pairs
+Purchase of Production Equipment | New (000s of pairs) | [sel L1 -> 0] | [sel L2 -> 0 dis] | [sel L3 -> 0] | [sel L2 -> 0 dis]
+Refurbished (000s of pairs) | [sel L1 -> 0] | [sel L2 -> 0 dis] | [sel L3 -> 0] | [sel L2 -> 0 dis]
+<2>Sale of Existing Equipment (oldest equipment will be sold first) | [sel L4 -> 0] | [sel L2 -> 0 dis] | [sel L4 -> 0] | [sel L2 -> 0 dis]
+<2>Total Footwear Production Capability in Y12 (without OT) | 4,000 pairs | 0 pairs | 4,000 pairs | 0 pairs
+<2>Percentage of New / Refurbished Production Equipment | 100% 0% | 0% 0% | 0% 100% | 0% 0%
+## Production Improvement Options Decision Entries Table
+<3>Production Improvement Options | <2>North America Facility | <2>Europe-Africa Facility | <2>Asia-Pacific Facility | <2>Latin America Facility
+Option A | Purchase of special equipment to reduce reject rate by 50% | Capital outlay ($000s) | $10,000 | [sel L5 -> No] | $0 | [sel L5 -> No dis] | $10,000 | [sel L5 -> No] | $0 | [sel L5 -> No dis]
+Projected annual cost savings at current reject rate ($000s) | $2,293 | $0 | $3,101 | $0
+Option B | Layout revisions to reduce production run setup costs by 50% | Capital outlay ($000s) | $6,400 | [sel L5 -> No] | $0 | [sel L5 -> No dis] | $6,400 | [sel L5 -> No] | $0 | [sel L5 -> No dis]
+Projected annual cost savings at current model count ($000s) | $1,860 | $0 | $1,860 | $0
+Option C | Purchase of special equipment to increase S/Q rating by 1 star | Capital outlay ($000s) | $19,200 | [sel L5 -> No] | $0 | [sel L5 -> No dis] | $19,200 | [sel L5 -> No] | $0 | [sel L5 -> No dis]
+Projected annual cost savings at current S/Q effort ($000s) | $3,402 | $0 | $4,203 | $0
+Option D | Robot-assisted production to increase worker productivity by 50% | Capital outlay ($000s) | $57,600 | [sel L5 -> No] | $0 | [sel L5 -> No dis] | $57,600 | [sel L5 -> No] | $0 | [sel L5 -> No dis]
+Projected annual cost savings at current production / comp. | $7,371 | $0 | $2,004 | $0
+## Space for Production Equipment Decision Entries Table
+Space for Production Equipment (000s of pairs w/o OT) | North America Facility | Europe-Africa Facility | Asia-Pacific Facility | Latin America Facility
+Equipment Space at the End of Year 11 | 5,000 pairs | 0 pairs | 6,000 pairs | 0 pairs
+Construction of Additional Space (initiated in Y11) | 0 | 0 | 0 | 0
+Space Available for Equipment in Year 12 | 5,000 pairs | 0 pairs | 6,000 pairs | 0 pairs
+Construction of New / Additional Space (available in Year 13) | [sel L6 -> 0] | [sel L6 -> 0] | [sel L6 -> 0] | [sel L6 -> 0]
+Space Available for Production Equipment in Year 13 | 5,000 pairs | 0 pairs | 6,000 pairs | 0 pairs
+Capital Outlays in Year 12 ($000s) | Purchase of New Equipment | $ 0 | $ 0 | $ 0 | $ 0
+Purchase of Refurbished Equipment | 0 | 0 | 0 | 0
+– Book Value of Equipment Sold | 0 | 0 | 0 | 0
+Equipment Upgrade Options | 0 | 0 | 0 | 0
+Energy Efficiency Initiatives | 0 | 0 | 0 | 0
+New / Additional Facility Space | 0 | 0 | 0 | 0
+Net Capital Outlays in Year 12 | $ 0 | $ 0 | $ 0 | $ 0

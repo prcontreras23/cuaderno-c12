@@ -1,0 +1,78 @@
+PAGES /users/program/v3/cor/facilities-equipment y /cor/production-workforce
+TITLE Company Operating Reports — Company A — Year 11
+CAPTURA 2026-12-01 (solo lectura). Columnas: North America | Europe-Africa | Asia-Pacific | Latin America | Total
+
+# FACILITIES AND EQUIPMENT
+## Facility Space
+Facility Space Available in Year 10 (000s of pairs) | 5,000 | 0 | 6,000 | 0 | 11,000
+Completion of New/Additional Space (initiated in Y10) | 0 | 0 | 0 | 0 | 0
+Facility Space Available in Y11 | 5,000 | 0 | 6,000 | 0 | 11,000
+Beginning Gross Investment in Facility Space ($000s) | 96,000 | 0 | 114,000 | 0 | 210,000
++ Investment in Additional Facility Space (initiated in Y10) | 0 | 0 | 0 | 0 | 0
++ Capital Cost for Improved Working Conditions (CSRC) | 0 | 0 | 0 | 0 | 0
+Gross Investment in Facility Space ($000s) | 96,000 | 0 | 114,000 | 0 | 210,000
+– Accumulated Depreciation (through Year 10) | 19,500 | 0 | 12,350 | 0 | 31,850
+– Current Year 11 Depreciation (2.5% of gross investment) | 2,400 | 0 | 2,850 | 0 | 5,250
+Net Investment in Facility Space ($000s) | 74,100 | 0 | 98,800 | 0 | 172,900
+Construction Work-In-Progress (new space available in Y12) | 0 | 0 | 0 | 0 | 0
+Capital Cost of Construction Work-In-Progress ($000s) | 0 | 0 | 0 | 0 | 0
+(Costo de espacio: 96,000 ÷ 5,000 = 114,000 ÷ 6,000 = $19.2 por par de capacidad.)
+
+## Footwear Production Equipment
+Production Equipment In-Place in Y10 (000s of pairs without OT) | 4,000 | 0 | 4,000 | 0 | 8,000
+Purchase of Additional Equipment — New | 0 | 0 | 0 | 0 | 0
+Purchase of Additional Equipment — Refurbished | 0 | 0 | 0 | 0 | 0
+Equipment Sold | 0 | 0 | 0 | 0 | 0
+Production Equipment Available in Y11 | 4,000 | 0 | 4,000 | 0 | 8,000
+Percentage of New vs. Refurbished Equipment in Y11 | 100.0% / 0.0% | 0 / 0 | 0.0% / 100.0% | 0 / 0 | 50.0% / 50.0%
+Beginning Gross Investment in Equipment ($000s) | 80,000 | 0 | 57,600 | 0 | 137,600
++ New Equipment / Refurbished / Improvement Options / Energy Efficiency / – Equipment Sold | todos 0
+Gross Investment in Production Equipment | 80,000 | 0 | 57,600 | 0 | 137,600
+– Accumulated Depreciation (through Year 10) | 48,000 | 0 | 23,040 | 0 | 71,040
+– Current Year 11 Depreciation (10% of gross investment) | 8,000 | 0 | 5,760 | 0 | 13,760
+Net Investment in Production Equipment ($000s) | 24,000 | 0 | 28,800 | 0 | 52,800
+Production Improvement Options: ninguna ordenada ni en uso.
+(Costo de equipo: nuevo 80,000 ÷ 4,000 = $20 por par; reacondicionado 57,600 ÷ 4,000 = $14.4 por par. Depreciación total Y11: 5,250 + 13,760 = 19,010.)
+
+# PRODUCTION AND WORKFORCE
+## Production Statistics (Branded | P-Label por región)
+Regular-Time Pairs (000s) | 4,000 | 0 | 0 | 0 | 4,000 | 0 | 0 | 0 | Total 8,000 | 0
+Overtime Pairs | 33 | 430 | 0 | 0 | 249 | 444 | 0 | 0 | Total 282 | 874
+Rejected Pairs | –246 | –26 | 0 | 0 | –374 | –39 | 0 | 0 | Total –620 | –65
+Net Footwear Production | 3,787 | 404 | 0 | 0 | 3,875 | 405 | 0 | 0 | Total 7,662 | 809
+S/Q Rating of Pairs Produced | 5.2 | 3.4 | 0 | 0 | 4.7 | 3.5 | 0 | 0
+Number of Models Produced | 200 | 100 | 0 | 0 | 200 | 100 | 0 | 0
+Reject Rate (% of regular + overtime pairs) | 6.1% | 6.0% | 0 | 0 | 8.8% | 8.7% | 0 | 0 | Total 7.5% | 7.4%
+Cost of Rejected Pairs ($000s) | 5,908 | 675 | 0 | 0 | 7,440 | 855 | 0 | 0 | Total 13,348 | 1,530
+Cost of Rejected Pairs ($ per pair) | 1.56 | 1.67 | 0 | 0 | 1.92 | 2.11 | 0 | 0 | Total 1.77 | 1.92
+Production Capability (000s of pairs without OT) | 4,000 | 0 | 4,000 | 0 | 8,000
+Total Production (including rejected pairs) | 4,463 | 0 | 4,693 | 0 | 9,156
+Utilization of Production Capability (max = 120%) | 112% | 0% | 117% | 0% | 115%
+
+## Workforce Statistics (Annual $ per Worker | Total Cost $000s)
+Base Wages | N.A. 35,020 | 28,226 | A-P 12,360 | 14,016 | Total 42,242
+Incentive Pay | N.A. 4,660 | 3,756 | A-P 2,413 | 2,736 | Total 6,492
+Fringe Benefits | N.A. 2,000 | 1,612 | A-P 2,000 | 2,268 | Total 3,880
+Total Regular Comp. | N.A. 41,680 | 33,594 | A-P 16,773 | 19,020 | Total 52,614
+Overtime Pay | N.A. 6,618 | 5,334 | A-P 3,630 | 4,116 | Total 9,450
+Total Compensation | N.A. 48,298 | 38,928 | A-P 20,403 | 23,136 | Total 62,064
+Best Practices Training Expenditures (in Y11) | N.A. 1,000 | 806 | A-P 1,000 | 1,134 | Total 1,940
+Supervisory Compensation (salary + benefits) | N.A. 63,000 | 1,008 | A-P 26,250 | 604 | Total 1,612
+Incentive Pay as % of Regular Compensation | N.A. 11.2% | A-P 14.4%
+Cumulative Best Practices (total $ per worker) | N.A. 1,600 | A-P 1,400
+Workforce Productivity (pairs per worker per year) Y10 | Y11 | N.A. 5,000 | 4,965 | A-P 3,500 | 3,528
+Number of Workers Employed Y10 | Y11 | N.A. 800 | 806 | A-P 1,143 | 1,134 | Total 1,943 | 1,940
+Number of Supervisors Employed Y10 | Y11 | N.A. 20 | 16 | A-P 29 | 23 | Total 49 | 39
+
+## Branded Production Costs ($000s | $/Pair) — solo marca propia
+ | North America | Asia-Pacific | Total
+Materials Costs | 34,684 | 9.16 | 36,541 | 9.43 | 71,225 | 9.30
+Production Labor | 33,974 | 8.97 | 20,499 | 5.29 | 54,473 | 7.11
+Best Practices Training | 729 | 0.19 | 1,026 | 0.26 | 1,755 | 0.23
+Supervisory Costs | 911 | 0.24 | 547 | 0.14 | 1,458 | 0.19
+Enhanced Styling/Features | 4,000 | 1.06 | 4,000 | 1.03 | 8,000 | 1.04
+TQM/6-Sigma Program | 5,646 | 1.49 | 5,949 | 1.54 | 11,595 | 1.51
+Production Run Setup | 4,500 | 1.19 | 4,500 | 1.16 | 9,000 | 1.17
+Facilities Maintenance | 2,907 | 0.77 | 3,755 | 0.97 | 6,662 | 0.87
+Depreciation Expense | 9,402 | 2.48 | 7,792 | 2.01 | 17,194 | 2.24
+Total Production Costs | 96,753 | 25.55 | 84,609 | 21.83 | 181,362 | 23.67

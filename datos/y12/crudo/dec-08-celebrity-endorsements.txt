@@ -1,0 +1,26 @@
+PAGE /users/program/v3/decisions/celebrities
+TITLE Celebrity Endorsements - BSG Decisions & Reports
+CAPTURA 2026-12-01 (solo lectura, decisiones guardadas a esa fecha)
+COUNTS sel 0 inp 4 tables 2 outside 1
+NOTA: hay 1 control fuera de las tablas que el extractor no describió (pendiente de identificar). Las columnas Terminate Contract Early y Offer Priority salieron vacías para la Compañía A, que no tiene contratos.
+ROWS
+## Celebrity Endorsements Table
+Celebrity | Appeal Index N.A. | E-A | A.P. | L-A | Currently Signed By | Contract Amount ($000s / yr.) | Terminate Contract Early | Contract Length | Available for Offer | Contract Offer ($000s / yr.) | Offer Priority
+Harry Kane | 85 | 65 | 60 | 40 | C Company | 2,000 | | 2 years | Year 13 | |
+Juan Soto | 100 | 70 | 65 | 75 | C Company | 5,000 | | 2 years | Year 13 | |
+Kylian Mbappé | 70 | 100 | 70 | 55 | E Company | 1,000 | | 2 years | Year 13 | |
+Bruno Mars | 60 | 50 | 60 | 95 | [unsigned] | 0 | | 2 years | NOW | $ [in text -> 0] |
+Yordan Alvarez | 40 | 85 | 60 | 100 | [unsigned] | 0 | | 3 years | NOW | $ [in text -> 0] |
+Luka Dončić | 60 | 45 | 100 | 65 | F Company | 1,500 | | 3 years | Year 14 | |
+Skatelyn Park | 75 | 80 | 95 | 60 | [unsigned] | 0 | | 3 years | NOW | $ [in text -> 0] |
+Lionel Messi | 75 | 70 | 55 | 90 | E Company | 1,000 | | 3 years | Year 14 | |
+## Most Recent Contract Offers Table
+Celebrity | No. of Offers | Highest Offer | 2nd Highest | 3rd Highest
+Harry Kane | 1 | 2,000 (C) | 0 | 0
+Juan Soto | 3 | 5,000 (C) | 3,500 (F) | 500 (E)
+Kylian Mbappé | 2 | 1,000 (E) | 1,000 (C) | 0
+Bruno Mars | 0 | 0 | 0 | 0
+Yordan Alvarez | 0 | 0 | 0 | 0
+Luka Dončić | 3 | 1,500 (F) | 1,000 (C) | 500 (E)
+Skatelyn Park | 0 | 0 | 0 | 0
+Lionel Messi | 2 | 1,000 (E) | 1,000 (C) | 0

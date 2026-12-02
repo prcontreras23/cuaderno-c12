@@ -1,0 +1,125 @@
+PAGES /users/program/v3/cor/income y /cor/financials
+TITLE Company Operating Reports — Company A — Year 11 ($000s salvo indicación)
+CAPTURA 2026-12-01 (solo lectura)
+
+# INCOME STATEMENT
+## Consolidated Income Statement
+ | North America | Europe-Africa | Asia-Pacific | Latin America | Company Total
+Segment Revenues — Internet | 40,227 | 32,955 | 22,340 | 27,547 | 123,069
+Segment Revenues — Wholesale | 92,832 | 89,570 | 61,584 | 65,614 | 309,600
+Segment Revenues — Private-Label | 6,464 | 7,474 | 6,496 | 7,511 | 27,945
+Gross Revenues from Footwear Sales | 139,523 | 129,999 | 90,420 | 100,672 | 460,614
+± Exchange Rate Adjustments | 0 | 0 | 0 | 0 | 0
+Net Revenues from Footwear Sales | 139,523 | 129,999 | 90,420 | 100,672 | 460,614
+Cost of Pairs Sold | 70,446 | 74,136 | 40,776 | 60,213 | 245,571
+Warehouse Expenses | 14,365 | 12,177 | 9,588 | 10,015 | 46,145
+Marketing Expenses | 24,019 | 22,031 | 17,641 | 17,052 | 80,743
+Administrative Expenses | 4,833 | 4,121 | 3,098 | 3,098 | 15,150
+Operating Profit (Loss) | 25,860 | 17,534 | 19,317 | 10,294 | 73,005
+Interest Income (Expense) | -8,708
+Other Income or (Expense) | 0
+Pre-Tax Profit (Loss) | 64,297
+Income Taxes | 19,289 (30.0% del pre-tax)
+Net Profit (Loss) | 45,008
+Profitability and Payout: Year 10 EPS $2.00, DPS $1.00 | Year 11 EPS $2.25, DPS $0.00
+
+## Internet Market Performance ($000s | $/Pair)
+ | North America | Europe-Africa | Asia-Pacific | Latin America | Total
+Gross Revenues from Internet Sales | 33,902 | 67.00 | 28,080 | 72.00 | 18,827 | 67.00 | 23,472 | 72.00 | 104,281 | 69.38
+± Exchange Rate Adjustments | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00
+Customer-Paid Shipping Fees | 6,325 | 12.50 | 4,875 | 12.50 | 3,513 | 12.50 | 4,075 | 12.50 | 18,788 | 12.50
+Net Internet Revenues | 40,227 | 79.50 | 32,955 | 84.50 | 22,340 | 79.50 | 27,547 | 84.50 | 123,069 | 81.88
+Cost of Pairs Sold | 13,412 | 26.51 | 12,553 | 32.19 | 6,413 | 22.82 | 11,026 | 33.82 | 43,404 | 28.88
+Warehouse Expenses | 6,540 | 12.92 | 5,068 | 12.99 | 3,697 | 13.16 | 4,288 | 13.15 | 19,593 | 13.04
+Marketing Expenses | 8,224 | 16.25 | 7,338 | 18.82 | 6,588 | 23.44 | 6,713 | 20.59 | 28,863 | 19.20
+Administrative Expenses | 1,002 | 1.98 | 773 | 1.98 | 557 | 1.98 | 646 | 1.98 | 2,978 | 1.98
+Operating Profit (Loss) | 11,049 | 21.84 | 7,223 | 18.52 | 5,085 | 18.10 | 4,874 | 14.95 | 28,231 | 18.78
+Segment Statistics (Year 10 | Year 11 por región, luego total)
+Pairs Sold (000s) | 353 | 506 | 300 | 390 | 225 | 281 | 225 | 326 | 1,103 | 1,503
+Market Share | 16.7% | 25.3% | 16.7% | 20.4% | 16.7% | 18.6% | 16.7% | 22.9% | 16.7% | 22.3%
+Operating Profit Margin | 22.5% | 27.5% | 17.9% | 21.9% | 17.5% | 22.8% | 9.8% | 17.7% | 17.5% | 22.9%
+
+## Wholesale Market Performance ($000s | $/Pair)
+Gross Wholesale Revenues | 92,832 | 48.00 | 89,570 | 53.00 | 61,584 | 48.00 | 65,614 | 53.00 | 309,600 | 50.38
+± Exchange Rate Adjustments | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00 | 0 | 0.00
+Net Wholesale Revenues | 92,832 | 48.00 | 89,570 | 53.00 | 61,584 | 48.00 | 65,614 | 53.00 | 309,600 | 50.38
+Cost of Pairs Sold | 51,261 | 26.51 | 54,396 | 32.19 | 29,280 | 22.82 | 41,871 | 33.82 | 176,808 | 28.77
+Warehouse Expenses | 7,623 | 3.94 | 6,907 | 4.09 | 5,688 | 4.43 | 5,524 | 4.46 | 25,742 | 4.19
+Marketing Expenses | 15,795 | 8.17 | 14,693 | 8.69 | 11,053 | 8.61 | 10,339 | 8.35 | 51,880 | 8.44
+Administrative Expenses | 3,831 | 1.98 | 3,348 | 1.98 | 2,541 | 1.98 | 2,452 | 1.98 | 12,172 | 1.98
+Operating Profit (Loss) | 14,322 | 7.41 | 10,226 | 6.05 | 13,022 | 10.15 | 5,428 | 4.38 | 42,998 | 7.00
+Segment Statistics (Year 10 | Year 11 por región, luego total)
+Pairs Sold (000s) | 1,997 | 1,934 | 1,700 | 1,690 | 1,275 | 1,283 | 1,275 | 1,238 | 6,247 | 6,145
+Market Share | 16.7% | 16.9% | 16.7% | 16.6% | 16.7% | 18.2% | 16.7% | 17.8% | 16.7% | 17.2%
+Operating Profit Margin | 18.3% | 15.4% | 13.3% | 11.4% | 21.9% | 21.1% | 9.1% | 8.3% | 15.6% | 13.9%
+
+# BALANCE SHEET (fin del Año 11)
+## Assets
+Cash On Hand | 54,793
+Accounts Receivable | 84,386
+Footwear Inventories | 6,766
+Total Current Assets | 145,945
+Net Investment in Facilities and Equipment | 225,700
+Construction Work In Progress (for new space) | 0
+Production Improvement Options On Order | 0
+Total Fixed Assets | 225,700
+Total Assets | 371,645
+## Liabilities
+Accounts Payable | 19,408
+1-Year Bank Loan Payable | 0
+Current Portion of Long-Term Bank Loans | 15,900
+Overdraft Loan Payable | 0
+Total Current Liabilities | 35,308
+Long Term Bank Loans Outstanding | 81,300
+Total Liabilities | 116,608
+## Shareholder Equity (Beginning Balance | Change in Y11 | Ending)
+Common Stock | 20,000 | 0 | 20,000
+Additional Capital | 110,000 | 0 | 110,000
+Retained Earnings | 80,029 | 45,008 | 125,037
+Total Shareholder Equity | 210,029 | 45,008 | 255,037
+Return On Average Shareholder Equity | 19.4%
+## Long-term bank loans outstanding
+Loan | Initial Year | Original Principal | Interest Rate | Term | Outstanding Principal | Annual Principal Payment | Year 12 Interest Payable
+1 | Y4 | 60,000 | 8.2% | 10-yr | 18,000 | 6,000 | 1,476
+2 | Y9 | 99,000 | 7.7% | 10-yr | 79,200 | 9,900 | 6,098
+(Suma intereses Y12: 7,574 = Interest Payments de la pantalla Finance. 97,200 de principal = 15,900 corriente + 81,300 largo plazo.)
+
+# CASH FLOW STATEMENT (Año 11)
+## Cash Inflows
+Beginning Cash Balance (carried over from prior year) | 6,074
+Receipts from Footwear Sales | 461,811
+Bank Loans 1-Year | 0 ; 5-Year | 0 ; 10-Year | 0
+Stock Issue (0 shares issued) | 0
+Sale of Production Equipment | 0
+Interest Income on Y10 Cash Balance | 121
+Loan to Cover Overdraft (1-year loan @ 9.9%) | 0
+Cash Refund (awarded by instructor) | 0
+Total Cash Available from All Sources | 468,006
+## Cash Outlays
+Payments to Materials Suppliers | 77,613
+Production Expenses (excluding depreciation) | 105,600
+Distribution and Warehouse Expenses | 90,089
+Marketing and Administrative Expenses | 95,893
+Capital Outlays — Facility Expansion | 0 ; Equipment Purchases | 0 ; Production Imp. Options | 0 ; Energy Efficiency Initiatives | 0
+Bank Loan Repayment — 1-Year | 0 ; 5-Year | 0 ; 10-Year | 15,900
+Interest Payments — Bank Loans | 8,829 ; Y10 Overdraft Loan | 0
+Stock Repurchase | 0
+Income Tax Payments | 19,289
+Dividend Payments to Shareholders | 0
+Charitable Contributions | 0
+Cash Fine (assessed by instructor) | 0
+Total Cash Outlays | 413,213
+Net Cash Balance (at the end of Year 11) | 54,793
+
+# SELECTED FINANCIAL STATISTICS (Año 11)
+Interest Coverage Ratio (oper. profit ÷ interest exp.) | 8.38
+Debt to Assets Ratio (total liabilities ÷ total assets) | 0.31
+Default Risk Ratio (cash flow from ops ÷ principal payments) | 4.03
+Risk of Default | Low
+Credit Rating (at the end of Year 11) | A–
+Current Ratio | 4.13
+Operating Profit Margin | 15.8%
+Net Profit Margin | 9.8%
+Dividend Payout | 0.0%
+Cash Flow from Operations (after-tax profit + depreciation) | 64,018
+Total Principal Payments | 15,900

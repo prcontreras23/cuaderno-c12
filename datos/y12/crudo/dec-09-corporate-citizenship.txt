@@ -1,0 +1,39 @@
+PAGE /users/program/v3/decisions/csrc
+TITLE Corporate Citizenship - BSG Decisions & Reports
+CAPTURA 2026-12-01 (solo lectura, decisiones guardadas a esa fecha)
+COUNTS sel 8 inp 0 tables 5 outside 0
+LISTS
+L1: No ; Yes
+L2: 0 ; 50..500 paso 25
+L3: 0..10000 paso 1000
+L4: 0%..10% paso 1%
+NOTA: las descripciones de cada iniciativa no se copian; abajo va solo el efecto en costos, resumido.
+ROWS
+## CSRC Initiatives (decisiones)
+Use of Recycled Boxing / Packaging | [sel L1 -> No] | efecto: +$0.15 por par en empaque
+Energy Efficiency Initiatives ($000s) | $ [sel L2 -> 0] | efecto: inversión por planta y por millón de pares de capacidad; capital depreciado al 10% anual
+Charitable Contributions | $ [sel L3 -> 0] total, o [sel L4 -> 0%] of pretax profit | efecto: deducible; va en Other Expense del estado de resultados
+Ethics Training / Enforcement | [sel L1 -> No] | efecto: +$400k al año en gastos administrativos
+Improved Working Conditions — Cafeteria and On-Site Child Care Facilities for Plant Employees | [sel L1 -> No] | efecto: inversión única de $2.5 millones y +$600k al año por planta; +100 pares por obrero (una vez)
+Improved Working Conditions — Additional Safety Equipment and Improved Lighting / Ventilation | [sel L1 -> No] | efecto: inversión única de $3.0 millones y +$500k al año por planta; +100 pares por obrero (una vez)
+Institution of a Supplier Code of Conduct | [sel L1 -> No] | efecto: +$750k al año por planta
+Cash Outlays for Corporate Social Responsibility and Citizenship in Year 12 | Total Cash Outlays ($000s) $0 | Per Pair Sold ($ per pair) $0.00
+## Company CSRC Efforts Table
+<2>Company CSRC Efforts | Year 7 | Year 8 | Year 9 | Year 10 | Year 11
+<2>Recycled Boxing / Packaging | No | No | No | No | No
+<2>Energy Efficiency Initiatives ($000s) | 0 | 0 | 0 | 0 | 0
+<2>Charitable Contributions ($000s) | 0 | 0 | 0 | 0 | 0
+<2>Ethics Training / Enforcement | No | No | No | No | No
+Improved Working Conditions | Facilities | No | No | No | No | No
+Safety/Lighting | No | No | No | No | No
+<2>Supplier Code of Conduct | No | No | No | No | No
+Total Cash Outlays | Thousands of $ | 0 | 0 | 0 | 0 | 0
+$ Per Unit Sold | 0.00 | 0.00 | 0.00 | 0.00 | 0.00
+## Industry 60 CSRC Cash Outlays Table
+<2>Industry 60 CSRC Cash Outlays | Year 10 | Year 11
+Thousands of $ | High | 0 | 1,488
+Average | 0 | 248
+Low | 0 | 0
+$ Per Unit Sold | High | 0.00 | 0.21
+Average | 0.00 | 0.04
+Low | 0.00 | 0.00
