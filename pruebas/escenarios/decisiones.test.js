@@ -109,6 +109,16 @@ test('listas y rangos con paso: fuera de la lista o del paso se rechazan', () =>
   assert.ok(validarDecisiones(con('brandedProduction.pares.na', 4800)).ok);
 });
 
+test('envíos y pares a fabricar son enteros en miles: los decimales se rechazan', () => {
+  malo(con('distribution.envios.na.na', 0.5), 'distribution.envios.na.na');
+  malo(con('privateLabel.envios.na.na', 10.25), 'privateLabel.envios.na.na');
+  malo(con('brandedProduction.pares.na', 4033.5), 'brandedProduction.pares.na');
+  assert.ok(validarDecisiones(con('distribution.envios.na.na', 2421)).ok);
+  assert.deepEqual(limitesDe('distribution.envios.na.ea'), { min: 0, max: 1e9, paso: 1 });
+  assert.equal(limitesDe('privateLabel.envios.ap.la').paso, 1);
+  assert.equal(limitesDe('brandedProduction.pares.na').paso, 1);
+});
+
 test('celebridades: nombres válidos y tope de entradas', () => {
   assert.ok(validarDecisiones(con('celebrities', { ofertas: { 'Bruno Mars': 100 }, ganadas: ['Bruno Mars'] })).ok);
   malo(con('celebrities', { ofertas: { '<script>': 1 } }), 'nombre no válido');

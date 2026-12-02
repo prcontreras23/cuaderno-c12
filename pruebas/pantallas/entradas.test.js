@@ -73,3 +73,12 @@ test('las decisiones guardadas cumplen todos los límites de la interfaz', async
   const { validarDecisiones } = await import('../../src/escenarios/decisiones.js');
   assert.equal(validarDecisiones(guardadas).ok, true);
 });
+
+test('envíos y pares a fabricar no aceptan decimales en la interfaz', () => {
+  for (const ruta of ['distribution.envios.na.ea', 'privateLabel.envios.ap.la', 'brandedProduction.pares.na']) {
+    const l = limitesDeEntrada(ruta, { max: 4800 });
+    assert.equal(interpretarEntrada('100', l).ok, true, ruta);
+    assert.equal(interpretarEntrada('100.5', l).ok, false, ruta);
+    assert.equal(interpretarEntrada('0.5', l).ok, false, ruta);
+  }
+});

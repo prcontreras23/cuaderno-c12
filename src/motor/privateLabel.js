@@ -17,14 +17,14 @@ export const privateLabel = memo((dec, base) => {
     const sup = num(d.superiorPct?.[p]);
     const sq = num(dec.estimados.sqPL?.[p]);
     if (hab && v.pl > 0 && sq < kp.minimoSQ) avisos.push(`Private-Label ${p}: S/Q ${sq} por debajo del mínimo global ${kp.minimoSQ}.`);
-    if (v.pl > v.restantePL + 1e-9) avisos.push(`Private-Label ${p}: ${v.pl} pares exceden la capacidad restante (${v.restantePL}).`);
+    if (v.plRecortado > 1e-9) avisos.push(`Private-Label ${p}: se piden ${v.plPedido} pares y la capacidad restante es ${Math.max(0, v.restantePL)}; se recortaron ${v.plRecortado} pares de los últimos almacenes.`);
     porPlanta[p] = {
       habilitada: hab,
       materiales: { estandarPct: hab ? 100 - sup : 0, superiorPct: sup },
       modelos: hab ? num(d.modelos ?? 100) : 0, stylingMilesPorModelo: num(d.styling?.[p]),
       sq: est(sq, 'S/Q de marca privada: fórmula no publicada; entrada manual'),
-      capacidadDisponible: v.restantePL,
-      envios: Object.fromEntries(REGIONES.map((w) => [w, num(d.envios?.[p]?.[w])])),
+      capacidadDisponible: Math.max(0, v.restantePL),
+      envios: { ...v.enviosPL },
       produccion: { regular: v.regPL, overtime: v.otPL, rechazados: redondear(v.rechPL, 0), tasaRechazo: est(v.tasaRechazoPL, 'entrada manual'), neto: redondear(v.netoPL, 0) },
       costoPorPar: cp[p].costoPorParNetoPL,
       costoTotal: cp[p].pl.total,
@@ -36,7 +36,7 @@ export const privateLabel = memo((dec, base) => {
     let ofrecidosBrutos = 0, costoProd = 0, flete = 0, arancel = 0;
     const lineas = [];
     for (const p of REGIONES) {
-      const env = num(d.envios?.[p]?.[w]);
+      const env = vol[p].enviosPL[w];
       if (!env) continue;
       const neto = env * (1 - vol[p].tasaRechazoPL);
       ofrecidosBrutos += neto;

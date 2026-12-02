@@ -46,7 +46,7 @@ export const ESQUEMA = O({
     tqm: P(rango(0, 5, 0.1)),
     // Horas extra hasta 20 % de la capacidad: el máximo exacto depende de la planta y del equipo (el motor y la
     // pantalla lo calculan); aquí va el máximo posible hoy (espacio de 6,000 × 1.2).
-    pares: P(numero(0, 7200)),
+    pares: P(rango(0, 7200, 1)), // enteros en miles
     precioEstandar: rango(4.92, 6.92, 0.1),
     precioSuperior: rango(11.62, 13.62, 0.1),
   }),
@@ -58,7 +58,7 @@ export const ESQUEMA = O({
     construccion: P(rango(0, 5000, 1000)),
   }),
   distribution: O({
-    envios: P(() => P(numero())),
+    envios: P(() => P(rango(0, TECHO, 1))), // enteros en miles
     liquidacionPct: P(lista(0, 25, 50, 75, 100)),
   }),
   internetMarketing: O({
@@ -88,7 +88,7 @@ export const ESQUEMA = O({
     superiorPct: P(rango(0, 100, 2)),
     styling: P(rango(0, 50, 2)),
     modelos: lista(100),
-    envios: P(() => P(numero())),
+    envios: P(() => P(rango(0, TECHO, 1))), // enteros en miles
     precioOferta: P(numero()),
     incorporar: P(SINO),
   }),

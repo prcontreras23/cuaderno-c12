@@ -92,6 +92,73 @@ test('el recorte de envíos manuales es determinista y sigue el orden de los alm
   assert.deepEqual(calcular(d, base).avisos, r.avisos);
 });
 
+const totalAlmacenes = (x) => ['na', 'ea', 'ap', 'la'].reduce((s, w) => s + x.pantallas.distribution.almacenes[w].disponibleVentaConEnvioAutomatico, 0);
+
+test('marca privada: la producción nunca pasa de la capacidad restante; ingresos y EPS no suben sobre lo factible', () => {
+  // Caso de la revisión: +1,000 a privateLabel.envios.na.na con 767 de capacidad restante (430 ya enviados).
+  const d = copia();
+  d.privateLabel.envios.na.na += 1000;
+  const r = calcular(d, base);
+  const pl = r.pantallas.privateLabel.porPlanta.na;
+  const produccion = pl.produccion.regular + pl.produccion.overtime;
+  assert.equal(pl.capacidadDisponible, 767);
+  assert.ok(produccion <= pl.capacidadDisponible + 1e-9, `${produccion} > ${pl.capacidadDisponible}`);
+  const marca = r.pantallas.brandedProduction.porPlanta.na;
+  assert.ok(marca.produccion.regular + marca.produccion.overtime + produccion <= marca.capacidad.total + 1e-9, 'marca propia + marca privada ≤ capacidad con horas extra');
+  assert.ok(r.avisos.some((x) => /Private-Label na/.test(x) && /se piden 1430 pares.*se recortaron 663 pares/.test(x)), r.avisos.join(' | '));
+  // Lo factible, en el orden de los almacenes: los 767 salen hacia N.A. y a E-A no le queda nada.
+  const factible = copia();
+  factible.privateLabel.envios.na = { na: 767, ea: 0, ap: 0, la: 0 };
+  const f = calcular(factible, base);
+  assert.equal(f.pantallas.privateLabel.porPlanta.na.produccion.regular + f.pantallas.privateLabel.porPlanta.na.produccion.overtime, 767);
+  // pedir de más da exactamente lo mismo que pedir lo factible: ingresos, EPS y costos no suben
+  assert.ok(r.estadoDeResultados.total.ingresosNetos <= f.estadoDeResultados.total.ingresosNetos + 1e-6, 'los ingresos no suben');
+  assert.ok(r.proyecciones.eps.valor <= f.proyecciones.eps.valor + 1e-9, 'el EPS no sube');
+  assert.ok(Math.abs(r.proyecciones.netRevenues.valor - f.proyecciones.netRevenues.valor) < 1e-6);
+  // y se queda lejos de las cifras sin recorte de la revisión (Net Revenues 497,444; EPS 2.63)
+  assert.ok(r.proyecciones.netRevenues.valor < 480000, String(r.proyecciones.netRevenues.valor));
+  assert.ok(r.proyecciones.eps.valor < 2.5, String(r.proyecciones.eps.valor));
+});
+
+test('marca privada: el recorte es determinista y sigue el orden de los almacenes', () => {
+  const d = copia();
+  d.privateLabel.envios.na = { na: 5000, ea: 5000, ap: 5000, la: 5000 };
+  const r = calcular(d, base);
+  const pl = r.pantallas.privateLabel.porPlanta.na;
+  assert.equal(pl.envios.na, pl.capacidadDisponible, 'el primer almacén se queda con la capacidad restante');
+  assert.equal(pl.envios.ea + pl.envios.ap + pl.envios.la, 0);
+  assert.equal(pl.produccion.regular + pl.produccion.overtime, pl.capacidadDisponible);
+  const solo = copia();
+  solo.privateLabel.envios.na = { na: 5000, ea: 0, ap: 0, la: 0 };
+  assert.equal(r.proyecciones.netRevenues.valor, calcular(solo, base).proyecciones.netRevenues.valor, 'pedir de más en los últimos almacenes equivale a no pedirlo');
+});
+
+test('con marca propia por encima de la capacidad total no queda capacidad para marca privada', () => {
+  const d = copia();
+  d.brandedProduction.pares.na = 4800;
+  const r = calcular(d, base);
+  const pl = r.pantallas.privateLabel.porPlanta.na;
+  assert.equal(pl.capacidadDisponible, 0);
+  assert.equal(pl.produccion.regular + pl.produccion.overtime, 0);
+});
+
+test('envíos con decimales no crean pares: el total en almacenes se conserva exacto', () => {
+  const d0 = copia();
+  for (const p of ['na', 'ea', 'ap', 'la']) for (const w of ['na', 'ea', 'ap', 'la']) d0.distribution.envios[p][w] = 0;
+  const a = calcular(d0, base);
+  const d = structuredClone(d0);
+  d.distribution.envios.na.na = 0.5;
+  const r = calcular(d, base);
+  assert.equal(totalAlmacenes(r), totalAlmacenes(a), 'sin crear ni perder pares');
+  for (const w of ['na', 'ea', 'ap', 'la']) assert.ok(Number.isInteger(r.pantallas.distribution.almacenes[w].disponibleVentaConEnvioAutomatico), `${w} entero`);
+  const f = structuredClone(d0);
+  f.distribution.envios.na = { na: 100.3, ea: 200.6, ap: 0.4, la: 0.7 };
+  f.brandedProduction.pares.ap = 4249.4;
+  const g = calcular(f, base);
+  assert.equal(totalAlmacenes(g), totalAlmacenes(a));
+  assert.ok(g.avisos.some((x) => /entero|redonde/i.test(x)), 'avisa que redondeó');
+});
+
 test('dividendo de $1.00 por acción: sale 20,000 de caja y del patrimonio', () => {
   const d = copia();
   const a = calcular(d, base);

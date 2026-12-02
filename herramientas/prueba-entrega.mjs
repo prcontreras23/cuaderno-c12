@@ -8,7 +8,11 @@ import { fileURLToPath } from 'node:url';
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PATRONES = ['pruebas/motor/*.test.js', 'pruebas/escenarios/*.test.js', 'pruebas/datos/*.test.js', 'pruebas/pantallas/*.test.js'];
 
-spawnSync(process.execPath, ['herramientas/armar.mjs'], { cwd: RAIZ, stdio: 'ignore' });
+const armar = spawnSync(process.execPath, [process.env.PRUEBA_ENTREGA_ARMAR || 'herramientas/armar.mjs'], { cwd: RAIZ, encoding: 'utf8' });
+if (armar.status !== 0) {
+  console.error(`ENTREGA NO LISTA: el armado de sitio/ falló (código ${armar.status ?? 'sin código'}).\n${(armar.stderr || armar.stdout || '').trim().slice(0, 800)}`);
+  process.exit(1);
+}
 const r = spawnSync(process.execPath, ['--test', '--test-reporter=tap', ...PATRONES], { cwd: RAIZ, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 const salida = `${r.stdout}\n${r.stderr}`;
 const cuenta = (nombre) => Number((salida.match(new RegExp(`^# ${nombre} (\\d+)`, 'm')) || [])[1] ?? NaN);

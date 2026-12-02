@@ -20,7 +20,9 @@ export const logistica = memo((dec, base) => {
     let usado = 0;
     let recortado = 0;
     for (const w of REGIONES) {
-      const pedido = Math.max(0, num(envios?.[p]?.[w]));
+      const bruto = Math.max(0, num(envios?.[p]?.[w]));
+      const pedido = redondear(bruto, 0); // los envíos son enteros en miles
+      if (Math.abs(bruto - pedido) > 1e-9) avisos.push(`Distribution ${p}→${w}: los envíos son números enteros en miles; ${bruto} se redondeó a ${pedido}.`);
       // Una planta nunca envía más de lo que tiene: el exceso se recorta en el orden de los almacenes de la pantalla.
       const cabe = Math.max(0, disponible - usado);
       manual[p][w] = Math.min(pedido, cabe);

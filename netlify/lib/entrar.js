@@ -8,7 +8,7 @@ export const VENTANA_MS = 15 * 60 * 1000;
 export const CLAVE_MIN_LARGO = 12;
 const MAX_CUERPO = 2048;
 const TOPE_REGISTROS = 100; // por IP: pasado este número ya no se escriben más registros (el bloqueo sigue)
-const LIMPIEZA_MAX = 20; // registros vencidos que se borran por solicitud
+const LIMPIEZA_MAX = 50; // registros vencidos (de cualquier IP) que se borran por solicitud
 
 const prefijoIp = (ip) => 'ip/' + createHash('sha256').update(String(ip || 'desconocida')).digest('hex').slice(0, 32) + '/';
 const marcaDe = (key) => Number(key.slice(key.lastIndexOf('/') + 1).split('-')[0]);
@@ -38,10 +38,11 @@ export async function manejarEntrada(request, { env, almacenIntentos, ip, ahora 
 
   const prefijo = prefijoIp(ip);
   const desde = ahora - VENTANA_MS;
-  const { blobs } = await almacenIntentos.list({ prefix: prefijo });
-  const previos = blobs.map((b) => b.key);
-  const vencidos = previos.filter((k) => !(marcaDe(k) > desde));
-  const vigentesPrevios = previos.filter((k) => marcaDe(k) > desde).length;
+  // Se lista todo `ip/`: los vencidos de cualquier IP se borran (el almacén no crece sin tope); los vigentes se cuentan solo para esta IP.
+  const { blobs } = await almacenIntentos.list({ prefix: 'ip/' });
+  const todos = blobs.map((b) => b.key);
+  const vencidos = todos.filter((k) => !(marcaDe(k) > desde));
+  const vigentesPrevios = todos.filter((k) => k.startsWith(prefijo) && marcaDe(k) > desde).length;
   if (vigentesPrevios < TOPE_REGISTROS) await almacenIntentos.setJSON(`${prefijo}${String(ahora).padStart(13, '0')}-${randomUUID()}`, { t: ahora });
   await Promise.all(vencidos.slice(0, LIMPIEZA_MAX).map((k) => almacenIntentos.delete(k)));
 
@@ -51,7 +52,7 @@ export async function manejarEntrada(request, { env, almacenIntentos, ip, ahora 
   if (marcas.length > MAX_INTENTOS) {
     const libera = marcas[Math.min(marcas.length - MAX_INTENTOS - 1, marcas.length - 1)] + VENTANA_MS;
     const espera = Math.max(1, Math.ceil((libera - ahora) / 1000));
-    return error(429, 'Demasiados intentos. Espere unos minutos.', {}, { 'retry-after': String(espera) });
+    return error(429, 'Demasiados intentos desde esta conexión. El bloqueo dura 15 minutos y se aplica por dirección IP: quienes compartan la misma red lo comparten.', {}, { 'retry-after': String(espera) });
   }
 
   if (!clavesIguales(clave, env.CLAVE_EQUIPO)) return error(401, 'Clave incorrecta.');

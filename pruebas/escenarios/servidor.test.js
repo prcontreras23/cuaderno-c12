@@ -215,3 +215,35 @@ test('sin Content-Length, el cuerpo se lee por trozos y se aborta al pasar el m�
   assert.equal(e.status, 413);
   assert.ok(cuenta2.leidos <= 5, `se leyeron ${cuenta2.leidos} trozos de 400`);
 });
+
+/* ---- limpieza del registro de intentos y mensaje del 429 ---- */
+test('los registros vencidos de cualquier IP se limpian al registrar un intento', async () => {
+  const ctx = montar();
+  const viejo = AHORA - 16 * 60 * 1000;
+  for (const ip of ['aaaa', 'bbbb', 'cccc']) for (let i = 0; i < 10; i++) await ctx.intentos.setJSON(`ip/${ip.repeat(8)}/${String(viejo - i).padStart(13, '0')}-x${i}`, { t: viejo });
+  assert.equal(ctx.intentos.m.size, 30);
+  await ctx.entrar('mala', '4.4.4.4');
+  const quedan = [...ctx.intentos.m.keys()];
+  assert.equal(quedan.length, 1, `quedan ${quedan.length}: solo el intento reciente`);
+  assert.ok(Number(quedan[0].split('/').pop().split('-')[0]) > AHORA - 1000);
+});
+
+test('el almacén de intentos no crece sin tope con IP distintas a lo largo del tiempo', async () => {
+  const intentos = almacenMemoria();
+  let t = AHORA;
+  for (let i = 0; i < 300; i++) {
+    t += 60 * 1000; // un intento por minuto desde una IP distinta
+    await manejarEntrada(req('POST', '/api/entrar', { cuerpo: { clave: 'mala' } }), { env: ENV, almacenIntentos: intentos, ip: `10.0.${i >> 8}.${i & 255}`, ahora: t });
+  }
+  assert.ok(intentos.m.size <= 20, `quedaron ${intentos.m.size} registros (ventana de 15 minutos = 15 intentos)`);
+});
+
+test('el 429 dice que el bloqueo es por IP y que compañeros en la misma red lo comparten', async () => {
+  const ctx = montar();
+  for (let i = 0; i < MAX_INTENTOS; i++) await ctx.entrar('mala');
+  const r = await ctx.entrar('mala');
+  assert.equal(r.status, 429);
+  const { error } = await r.json();
+  assert.match(error, /misma red/i);
+  assert.match(error, /15 minutos/);
+});

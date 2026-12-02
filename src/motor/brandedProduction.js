@@ -16,6 +16,7 @@ export const brandedProduction = memo((dec, base) => {
     const c = cp[p];
     const habilitada = v.capacidad > 0;
     const sup = num(d.superiorPct?.[p]);
+    if (Math.abs(v.marcaPedida - v.marca) > 1e-9) avisos.push(`Branded ${p}: los pares a fabricar son un número entero en miles; ${v.marcaPedida} se redondeó a ${v.marca}.`);
     if (v.marca + 0 > v.capacidadTotal + 1e-9) avisos.push(`Branded ${p}: ${v.marca} pares exceden la capacidad con horas extra (${v.capacidadTotal}).`);
     const fila = (miles) => ({ miles, porPar: divide(miles, v.netoMarca) });
     const costoPorProducido = divide(c.marca.total, v.marca);
