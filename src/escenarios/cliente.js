@@ -12,10 +12,9 @@ export class ErrorApi extends Error {
 
 async function pedir(metodo, ruta, cuerpo) {
   const opciones = { method: metodo, credentials: 'same-origin', headers: {} };
-  if (cuerpo !== undefined) {
-    opciones.headers['content-type'] = 'application/json';
-    opciones.body = JSON.stringify(cuerpo);
-  }
+  // Toda solicitud que escribe lleva application/json (el servidor lo exige, aunque no haya cuerpo).
+  if (metodo !== 'GET') opciones.headers['content-type'] = 'application/json';
+  if (cuerpo !== undefined) opciones.body = JSON.stringify(cuerpo);
   const r = await fetch(ruta, opciones);
   let datos = null;
   try { datos = await r.json(); } catch { /* sin cuerpo */ }
@@ -33,8 +32,8 @@ export const borrar = (id) => pedir('DELETE', ruta(id));
 export const duplicar = (id, { autor, nombre } = {}) => pedir('POST', `${ruta(id)}/duplicar`, { autor, nombre });
 
 /**
- * Crea (sin `id`) o actualiza. Para actualizar, pasar el `actualizado` que se leyó.
+ * Crea (sin `id`) o actualiza. Para actualizar, pasar la `version` que se leyó.
  * Si responde 409 (ErrorApi.estado === 409), preguntar al usuario y reintentar con `forzar: true`.
  */
-export const guardar = ({ id, nombre, autor, decisiones, actualizado, forzar }) =>
-  pedir('POST', '/api/escenarios', { id, nombre, autor, decisiones, actualizado, forzar });
+export const guardar = ({ id, nombre, autor, decisiones, version, forzar }) =>
+  pedir('POST', '/api/escenarios', { id, nombre, autor, decisiones, version, forzar });

@@ -18,8 +18,9 @@ export const volumenes = memo((dec, base) => {
     const otPL = pl - regPL;
     const rM = num(e.rechazoMarca?.[p]);
     const rP = num(e.rechazoPL?.[p]);
-    const rechMarca = redondear(marca * rM, 0);
-    const rechPL = redondear(pl * rP, 0);
+    // Se trabaja con pares rechazados sin redondear (BSG muestra el entero, pero calcula costos por par con decimales).
+    const rechMarca = marca * rM;
+    const rechPL = pl * rP;
     out[p] = {
       capacidad: cap, otMax, capacidadTotal: cap + otMax,
       marca, pl, total: marca + pl,

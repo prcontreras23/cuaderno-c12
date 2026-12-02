@@ -1,0 +1,2457 @@
+{
+ "id": "distribution",
+ "titulo": "Distribution & Warehouse",
+ "conteos": {
+  "sel": 4,
+  "inp": 16,
+  "tablas": 6,
+  "fuera": 0
+ },
+ "listas": {
+  "L1": [
+   "0",
+   "25",
+   "50",
+   "75",
+   "100"
+  ]
+ },
+ "tablas": [
+  {
+   "titulo": "Branded Distribution Decision Entries Table",
+   "ancho": 6,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Branded Distribution"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "North America Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Europe-Africa Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Asia-Pacific Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Latin America Facility"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Pairs Available for Shipment (000s produced after rejects)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Pairs to be Shipped from Facility to (000s of pairs)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "North America Warehouse"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Europe-Africa Warehouse"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Asia-Pacific Warehouse"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Latin America Warehouse"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Remaining Pairs to be Shipped (if left unshipped, will be shipped automatically)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "btn": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "btn": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "btn": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "btn": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Warehouse Inventory Table",
+   "ancho": 13,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Warehouse Operations"
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        "North America Warehouse"
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        "Europe-Africa Warehouse"
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        "Asia-Pacific Warehouse"
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        "Latin America Warehouse"
+       ]
+      }
+     ]
+    },
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Warehouse Operations Continued"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Inventory Left Over at the End of Year 11 (000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Warehouse Inventory Clearance Table",
+   "ancho": 9,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Inventory Clearance (prior to Year 12 operations)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        },
+        " %"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        },
+        " %"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        },
+        " %"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        },
+        " %"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Warehouse Clearance Statistics Table",
+   "ancho": 10,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Warehouse Clearance Statistics"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Discounted Clearance Revenues"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Direct Cost of Pairs Cleared"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Margin Over Direct Cost"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Warehouse Inventory, Shipments & Demand Table",
+   "ancho": 14,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Warehouse Inventory, Shipments & Demand"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Pairs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Models"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "S/Q"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Beginning Inventory (000s of pairs carried over from Year 11)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Incoming Shipments from (see Note 1 below)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "North America Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Europe-Africa Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Asia-Pacific Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Latin America Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Pairs Available for Sale in Year 12 (see Note 2 below)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Projected Demand (given branded marketing decision entries)"
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Required Inventory (needed to achieve delivery time)"
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Projected Inventory Surplus (Shortfall)"
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 3,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Projected Distribution & Warehouse Costs Table",
+   "ancho": 10,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Projected Distribution and Warehouse Costs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$000s"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$/pair"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Exchange Rate Cost Adjustment (on incoming shipments)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Freight on Footwear Shipments"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Tariffs on Pairs Imported"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Inventory Storage (on Y11 inventory)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Packaging / Shipping (iNet + wholesale)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Warehouse Lease / Maintenance"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Total Dist. and Whse. Costs"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

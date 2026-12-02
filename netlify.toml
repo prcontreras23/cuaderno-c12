@@ -1,64 +1,15 @@
 [build]
-  publish = "."
+  command = "node herramientas/armar.mjs"
+  publish = "sitio"
   functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
 
 [functions]
   node_bundler = "esbuild"
-
-# Esta carpeta se publica completa: se ocultan los archivos que no son del sitio.
-[[redirects]]
-  from = "/PLAN.md"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/pruebas/*"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/netlify/*"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/netlify.toml"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/package.json"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/package-lock.json"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/notas/*"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/datos/:anio/crudo/*"
-  to = "/404.html"
-  status = 404
-  force = true
-
-[[redirects]]
-  from = "/README.md"
-  to = "/404.html"
-  status = 404
-  force = true
+  # Datos de la partida: solo los lee la función `datos` (con sesión); no están en la carpeta publicada.
+  included_files = ["datos/y12/base.json", "datos/y12/decisiones-guardadas.json"]
 
 [[headers]]
   for = "/*"

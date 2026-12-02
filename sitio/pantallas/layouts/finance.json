@@ -1,0 +1,1188 @@
+{
+ "id": "finance",
+ "titulo": "Finance & Cash Flow",
+ "conteos": {
+  "sel": 2,
+  "inp": 6,
+  "tablas": 8,
+  "fuera": 0
+ },
+ "listas": {
+  "L1": [
+   "None",
+   "#1 $12,000k @ 8.2%",
+   "#2 $69,300k @ 7.7%"
+  ],
+  "L2": [
+   "N/A"
+  ]
+ },
+ "tablas": [
+  {
+   "titulo": "Sources of Additional Cash ($000s)",
+   "ancho": 3,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Shares of stock outstanding at the beginning of Year 12"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Projected Cash Available in Year 12 Table",
+   "ancho": 4,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 3,
+       "p": [
+        "Beginning Cash Balance (carried over from Year 11)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Cash Inflows"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        "Receipts from Footwear Sales"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Bank Loans"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "1-Year"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "5-Year"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "10-Year"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Sale of Used Production Equipment"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Interest on Year 11 Cash Balance"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Loan to Cover Overdraft (1-year loan)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 3,
+       "p": [
+        "Cash Refund (awarded by instructor)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 3,
+       "p": [
+        "Total Cash Available from All Sources"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Uses for Excess Cash ($000s)",
+   "ancho": 3,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Early Repayment of L-T Loans (Balance Sheet Note 8)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "#1 ",
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "#2 ",
+        {
+         "sel": "L2",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "in": true,
+         "dis": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Shares of stock outstanding at the end of Year 12"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Projected Cash Outlays in Year 12 Table",
+   "ancho": 4,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Cash Outlays"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        "Payments to Materials Suppliers"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Production Expenses (excluding depreciation)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Distribution and Warehouse Expenses"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Marketing and Administrative Expenses"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Capital Outlays"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Facility Expansion (new space)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Equipment Purchases"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Equipment Upgrade Options"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Energy Efficiency Initiatives"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Bank Loan Repayment"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "1-Year Loans"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "5-Year Loans"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "10-Year Loans"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Interest Payments"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Bank Loans"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Y11 Overdraft"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Income Tax Payments"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Dividend Payments to Shareholders"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Charitable Contributions"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Cash Fine (assessed by instructor)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 3,
+       "p": [
+        "Total Cash Outlays"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Other Important Financial Statistics Table",
+   "ancho": 3,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Other Important Financial Statistics"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Last Year"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 12 (projected)"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Interest Rate Paid on Overdraft Loans"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Interest Rate Received on Cash Balances"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Shareholder Equity (mandated minimum = $100 mil.)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Performance on Credit Rating Measures Table",
+   "ancho": 3,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Performance on Credit Rating Measures"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Last Year"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 12 (projected)"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Interest Coverage Ratio (operating profit ÷ interest exp.)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Debt to Assets Ratio (total debt ÷ total assets)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

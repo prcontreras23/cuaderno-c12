@@ -1,0 +1,1628 @@
+{
+ "id": "productionFacilities",
+ "titulo": "Production Facilities",
+ "conteos": {
+  "sel": 32,
+  "inp": 0,
+  "tablas": 4,
+  "fuera": 0
+ },
+ "listas": {
+  "L2": [
+   "0"
+  ],
+  "L1": [
+   "0",
+   "250",
+   "500",
+   "750",
+   "1000"
+  ],
+  "L3": [
+   "0",
+   "250",
+   "500",
+   "750",
+   "1000",
+   "1250",
+   "1500",
+   "1750",
+   "2000"
+  ],
+  "L4": [
+   "0",
+   "250",
+   "500",
+   "750",
+   "1000",
+   "1250",
+   "1500",
+   "1750",
+   "2000",
+   "2250",
+   "2500",
+   "2750",
+   "3000",
+   "3250",
+   "3500",
+   "3750",
+   "4000"
+  ],
+  "L5": [
+   "No",
+   "Yes"
+  ],
+  "L6": [
+   "0",
+   "1000",
+   "2000",
+   "3000",
+   "4000",
+   "5000"
+  ]
+ },
+ "tablas": [
+  {
+   "titulo": "Equipment for Footwear Production Decision Entries Table",
+   "ancho": 6,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Equipment for Footwear Production"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "North America Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Europe-Africa Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Asia-Pacific Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Latin America Facility"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Space Available for Footwear Production Equipment in Y12"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Production Equipment in Place at Beginning of Y12 (000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Purchase of Production Equipment"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "New (000s of pairs)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L2",
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L3",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L2",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Refurbished (000s of pairs)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L2",
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L3",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L2",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Sale of Existing Equipment (oldest equipment will be sold first)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L4",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L2",
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L4",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L2",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Total Footwear Production Capability in Y12 (without OT)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Percentage of New / Refurbished Production Equipment"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Production Improvement Options Decision Entries Table",
+   "ancho": 11,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 3,
+       "p": [
+        "Production Improvement Options"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        "North America Facility"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        "Europe-Africa Facility"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        "Asia-Pacific Facility"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        "Latin America Facility"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Option A"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Purchase of special equipment to reduce reject rate by 50%"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Capital outlay ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Projected annual cost savings at current reject rate ($000s)"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Option B"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Layout revisions to reduce production run setup costs by 50%"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Capital outlay ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Projected annual cost savings at current model count ($000s)"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Option C"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Purchase of special equipment to increase S/Q rating by 1 star"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Capital outlay ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Projected annual cost savings at current S/Q effort ($000s)"
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Option D"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Robot-assisted production to increase worker productivity by 50%"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Capital outlay ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L5",
+         "dis": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 2,
+       "p": [
+        "Projected annual cost savings at current production / comp."
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 2,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Space for Production Equipment Decision Entries Table",
+   "ancho": 6,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Space for Production Equipment (000s of pairs w/o OT)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "North America Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Europe-Africa Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Asia-Pacific Facility"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Latin America Facility"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Equipment Space at the End of Year 11"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Construction of Additional Space (initiated in Y11)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Space Available for Equipment in Year 12"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Construction of New / Additional Space (available in Year 13)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L6",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L6",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L6",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L6",
+         "dis": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Space Available for Production Equipment in Year 13"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Capital Outlays in Year 12 ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Purchase of New Equipment"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Purchase of Refurbished Equipment"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "– Book Value of Equipment Sold"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Equipment Upgrade Options"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Energy Efficiency Initiatives"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "New / Additional Facility Space"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Net Capital Outlays in Year 12"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

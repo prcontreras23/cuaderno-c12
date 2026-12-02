@@ -1,4 +1,4 @@
-import { REGIONES, porRegion, num, redondear, memo, sumaRegiones } from './util.js';
+import { REGIONES, porRegion, num, redondear, est, memo, sumaRegiones } from './util.js';
 
 /**
  * Pantalla 3 — Production Facilities.
@@ -13,11 +13,12 @@ export const productionFacilities = memo((dec, base) => {
     const ins = base.instalaciones[p];
     const nuevo = num(d.compraNuevo?.[p]);
     const ref = num(d.compraReacondicionado?.[p]);
-    const venta = num(d.venta?.[p]);
+    const ventaPedida = num(d.venta?.[p]);
+    const venta = Math.min(ventaPedida, ins.equipo); // no se vende más equipo del instalado: la capacidad no baja de 0
     const espacioY12 = ins.espacio + ins.construccionY11;
     const espacioLibre = espacioY12 - ins.equipo;
     if (nuevo + ref > espacioLibre + 1e-9) avisos.push(`Facilities ${p}: se compra más equipo (${nuevo + ref}) que el espacio libre (${espacioLibre}).`);
-    if (venta > ins.equipo + 1e-9) avisos.push(`Facilities ${p}: se vende más equipo (${venta}) que el instalado (${ins.equipo}).`);
+    if (ventaPedida > ins.equipo + 1e-9) avisos.push(`Facilities ${p}: se pide vender ${ventaPedida} de equipo y solo hay ${ins.equipo} instalado; se vendió ${ins.equipo}.`);
     const capacidad = ins.equipo + nuevo + ref - venta;
     // Mezcla nuevo/reacondicionado: la venta quita primero el equipo más viejo (se asume el reacondicionado).
     const nuevoExistente = (ins.equipo * ins.equipoNuevoPct) / 100;
@@ -34,8 +35,7 @@ export const productionFacilities = memo((dec, base) => {
       opciones[o] = {
         desembolso: costo,
         elegida,
-        ahorroAnual: dec.estimados?.opcionesAhorro?.[o]?.[p] ?? 0, // estimado: fórmula no publicada
-        ahorroEstimado: true,
+        ahorroAnual: est(dec.estimados?.opcionesAhorro?.[o]?.[p] ?? 0, 'ahorro anual proyectado: fórmula no publicada; entrada manual'),
       };
     }
     const valorLibrosPorPar = ins.equipo ? (ins.equipoBruto - ins.depAcumEquipo - ins.equipoBruto * k.depreciacion.equipo) / ins.equipo : 0;
@@ -44,8 +44,7 @@ export const productionFacilities = memo((dec, base) => {
     const compraRefMiles = ref * k.costoEquipo.reacondicionado;
     const opcionesMiles = ['A', 'B', 'C', 'D'].reduce((s, o) => s + (opciones[o].elegida ? opciones[o].desembolso : 0), 0);
     const espacioNuevoMiles = construccion * k.costoEspacioPorPar;
-    const energia = p === 'na' || p === 'ap' ? 0 : 0; // la casilla de energía vive en Corporate Citizenship; se suma en el flujo de caja
-    const netoCapital = compraNuevoMiles + compraRefMiles - valorLibrosVendido + opcionesMiles + espacioNuevoMiles + energia;
+    const netoCapital = compraNuevoMiles + compraRefMiles - valorLibrosVendido + opcionesMiles + espacioNuevoMiles;
     // Depreciación del año: 2.5% del espacio bruto y 10% del equipo bruto (incluye compras del año).
     const equipoBrutoY12 = ins.equipoBruto + compraNuevoMiles + compraRefMiles - (ins.equipo ? (ins.equipoBruto / ins.equipo) * venta : 0);
     const depEspacio = ins.espacioBruto * k.depreciacion.espacio;
