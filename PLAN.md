@@ -67,3 +67,7 @@ Página web para que el equipo de la Compañía A (maestría ADEN, Industria 60)
 - Sin marca, textos de ayuda ni código de GLO-BUS.
 - La clave no está en el repo.
 - La lista de diferencias de la Fase 4 está completa y explicada.
+
+## Pendiente antes de publicar (revisión de seguridad, 1 dic 2026)
+- `netlify/lib/entrar.js`: el contador de intentos fallidos se lee y se escribe sin control de concurrencia; muchas peticiones simultáneas pueden pasar del límite. Usar escritura condicional (ETag de Blobs) o un blob por intento, y una clave del equipo larga.
+- Mejor que las redirecciones: publicar solo una carpeta `sitio/` con lo público, en vez de la raíz del repo.

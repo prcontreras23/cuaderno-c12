@@ -1,0 +1,442 @@
+{
+ "_nota": "Valores guardados hoy en BSG para las 10 pantallas (captura 2026-12-01). Las claves por región usan na, ea, ap, la; las casillas deshabilitadas (plantas en E-A y L.A.) valen 0.",
+ "compensation": {
+  "pctBase": {
+   "na": 3,
+   "ea": 0,
+   "ap": 3,
+   "la": 0
+  },
+  "incentivo": {
+   "na": 1,
+   "ea": 0,
+   "ap": 0.75,
+   "la": 0
+  },
+  "fringe": {
+   "na": 2000,
+   "ea": 0,
+   "ap": 2000,
+   "la": 0
+  },
+  "bpTraining": {
+   "na": 1000,
+   "ea": 0,
+   "ap": 1000,
+   "la": 0
+  },
+  "ratioSupervisores": {
+   "na": 50,
+   "ea": 0,
+   "ap": 50,
+   "la": 0
+  },
+  "pctSupervisor": {
+   "na": 5,
+   "ea": 0,
+   "ap": 5,
+   "la": 0
+  }
+ },
+ "brandedProduction": {
+  "superiorPct": {
+   "na": 40,
+   "ea": 0,
+   "ap": 40,
+   "la": 0
+  },
+  "modelos": {
+   "na": 200,
+   "ea": 50,
+   "ap": 200,
+   "la": 50
+  },
+  "styling": {
+   "na": 20,
+   "ea": 0,
+   "ap": 20,
+   "la": 0
+  },
+  "tqm": {
+   "na": 1.4,
+   "ea": 0,
+   "ap": 1.4,
+   "la": 0
+  },
+  "pares": {
+   "na": 4033,
+   "ea": 0,
+   "ap": 4249,
+   "la": 0
+  },
+  "precioEstandar": 5.92,
+  "precioSuperior": 12.62
+ },
+ "productionFacilities": {
+  "compraNuevo": {
+   "na": 0,
+   "ea": 0,
+   "ap": 0,
+   "la": 0
+  },
+  "compraReacondicionado": {
+   "na": 0,
+   "ea": 0,
+   "ap": 0,
+   "la": 0
+  },
+  "venta": {
+   "na": 0,
+   "ea": 0,
+   "ap": 0,
+   "la": 0
+  },
+  "opcionA": {
+   "na": "No",
+   "ea": "No",
+   "ap": "No",
+   "la": "No"
+  },
+  "opcionB": {
+   "na": "No",
+   "ea": "No",
+   "ap": "No",
+   "la": "No"
+  },
+  "opcionC": {
+   "na": "No",
+   "ea": "No",
+   "ap": "No",
+   "la": "No"
+  },
+  "opcionD": {
+   "na": "No",
+   "ea": "No",
+   "ap": "No",
+   "la": "No"
+  },
+  "construccion": {
+   "na": 0,
+   "ea": 0,
+   "ap": 0,
+   "la": 0
+  }
+ },
+ "distribution": {
+  "envios": {
+   "na": {
+    "na": 2421,
+    "ea": 1330,
+    "ap": 0,
+    "la": 0
+   },
+   "ea": {
+    "na": 0,
+    "ea": 0,
+    "ap": 0,
+    "la": 0
+   },
+   "ap": {
+    "na": 0,
+    "ea": 730,
+    "ap": 1545,
+    "la": 1545
+   },
+   "la": {
+    "na": 0,
+    "ea": 0,
+    "ap": 0,
+    "la": 0
+   }
+  },
+  "liquidacionPct": {
+   "na": 0,
+   "ea": 0,
+   "ap": 0,
+   "la": 0
+  }
+ },
+ "internetMarketing": {
+  "precio": {
+   "na": 67,
+   "ea": 72,
+   "ap": 67,
+   "la": 72
+  },
+  "buscador": {
+   "na": 5000,
+   "ea": 4500,
+   "ap": 4000,
+   "la": 4000
+  },
+  "envioGratis": {
+   "na": "No",
+   "ea": "No",
+   "ap": "No",
+   "la": "No"
+  },
+  "competencia": {
+   "precio": {
+    "na": 95.17,
+    "ea": 84.17,
+    "ap": 75.83,
+    "la": 89.67
+   },
+   "buscador": {
+    "na": 5000,
+    "ea": 4500,
+    "ap": 4000,
+    "la": 4000
+   },
+   "envioGratis": {
+    "na": "None",
+    "ea": "None",
+    "ap": "None",
+    "la": "None"
+   }
+  }
+ },
+ "wholesaleMarketing": {
+  "precio": {
+   "na": 48,
+   "ea": 53,
+   "ap": 48,
+   "la": 53
+  },
+  "publicidad": {
+   "na": 10000,
+   "ea": 9000,
+   "ap": 8000,
+   "la": 7500
+  },
+  "rebate": {
+   "na": 5,
+   "ea": 5,
+   "ap": 5,
+   "la": 5
+  },
+  "entrega": {
+   "na": 3,
+   "ea": 3,
+   "ap": 3,
+   "la": 3
+  },
+  "apoyoMinoristas": {
+   "na": 4000,
+   "ea": 4000,
+   "ap": 2750,
+   "la": 2750
+  },
+  "competencia": {
+   "sq": {
+    "na": 4.5,
+    "ea": 4.3,
+    "ap": 4,
+    "la": 4.3
+   },
+   "modelos": {
+    "na": 184,
+    "ea": 196,
+    "ap": 216,
+    "la": 184
+   },
+   "precio": {
+    "na": 60.67,
+    "ea": 60.83,
+    "ap": 57.83,
+    "la": 61.17
+   },
+   "publicidad": {
+    "na": 10000,
+    "ea": 9000,
+    "ap": 8000,
+    "la": 7500
+   },
+   "rebate": {
+    "na": 5,
+    "ea": 5,
+    "ap": 5,
+    "la": 5
+   },
+   "entrega": {
+    "na": 2.7,
+    "ea": 3,
+    "ap": 2.8,
+    "la": 2.8
+   },
+   "apoyo": {
+    "na": 4000,
+    "ea": 4000,
+    "ap": 2750,
+    "la": 2750
+   }
+  }
+ },
+ "privateLabel": {
+  "superiorPct": {
+   "na": 16,
+   "ea": 0,
+   "ap": 26,
+   "la": 0
+  },
+  "styling": {
+   "na": 6,
+   "ea": 0,
+   "ap": 12,
+   "la": 0
+  },
+  "modelos": 100,
+  "envios": {
+   "na": {
+    "na": 215,
+    "ea": 215,
+    "ap": 0,
+    "la": 0
+   },
+   "ea": {
+    "na": 0,
+    "ea": 0,
+    "ap": 0,
+    "la": 0
+   },
+   "ap": {
+    "na": 0,
+    "ea": 0,
+    "ap": 222,
+    "la": 222
+   },
+   "la": {
+    "na": 0,
+    "ea": 0,
+    "ap": 0,
+    "la": 0
+   }
+  },
+  "precioOferta": {
+   "na": 32,
+   "ea": 37,
+   "ap": 32,
+   "la": 37
+  },
+  "incorporar": {
+   "na": "Yes",
+   "ea": "Yes",
+   "ap": "Yes",
+   "la": "Yes"
+  }
+ },
+ "celebrities": {
+  "ofertas": {
+   "Bruno Mars": 0,
+   "Yordan Alvarez": 0,
+   "Skatelyn Park": 0
+  }
+ },
+ "corporateCitizenship": {
+  "empaqueReciclado": "No",
+  "eficienciaEnergetica": 0,
+  "donacionMonto": 0,
+  "donacionPct": 0,
+  "etica": "No",
+  "cafeteria": "No",
+  "seguridad": "No",
+  "codigoProveedores": "No"
+ },
+ "finance": {
+  "prestamo1": 0,
+  "prestamo5": 0,
+  "prestamo10": 0,
+  "emisionAcciones": 0,
+  "pagoAnticipado": {
+   "1": "None",
+   "2": "N/A"
+  },
+  "dividendo": 0,
+  "recompraAcciones": 0
+ },
+ "estimados": {
+  "_nota": "Entradas manuales que BSG calcula con fórmulas no publicadas. Valor inicial = lo que muestran las capturas.",
+  "paresInternet": {
+   "na": 570,
+   "ea": 431,
+   "ap": 322,
+   "la": 382
+  },
+  "demandaMayoreo": {
+   "na": 3026,
+   "ea": 2332,
+   "ap": 1898,
+   "la": 1837
+  },
+  "tiendas": {
+   "na": 1409,
+   "ea": 1291,
+   "ap": 1071,
+   "la": 840
+  },
+  "sqMarca": {
+   "na": 5.2,
+   "ea": 0,
+   "ap": 4.7,
+   "la": 0
+  },
+  "rechazoMarca": {
+   "na": 0.061,
+   "ea": 0,
+   "ap": 0.087,
+   "la": 0
+  },
+  "productividad": {
+   "na": 5038,
+   "ea": 0,
+   "ap": 3595,
+   "la": 0
+  },
+  "inventarioRequerido": {
+   "na": 76,
+   "ea": 64,
+   "ap": 49,
+   "la": 49
+  },
+  "sqPL": {
+   "na": 3.4,
+   "ea": 0,
+   "ap": 3.6,
+   "la": 0
+  },
+  "rechazoPL": {
+   "na": 0.06,
+   "ea": 0,
+   "ap": 0.086,
+   "la": 0
+  },
+  "opcionesAhorro": {
+   "A": {
+    "na": 2293,
+    "ea": 0,
+    "ap": 3101,
+    "la": 0
+   },
+   "B": {
+    "na": 1860,
+    "ea": 0,
+    "ap": 1860,
+    "la": 0
+   },
+   "C": {
+    "na": 3402,
+    "ea": 0,
+    "ap": 4203,
+    "la": 0
+   },
+   "D": {
+    "na": 7371,
+    "ea": 0,
+    "ap": 2004,
+    "la": 0
+   }
+  },
+  "imagen": 66,
+  "credito": "A"
+ }
+}

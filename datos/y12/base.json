@@ -1,0 +1,1661 @@
+{
+ "_nota": "Datos de partida del Año 11 y constantes observadas en las capturas de datos/y12/crudo/ (1 dic 2026). Dinero en miles de USD salvo indicación. 'origen' dice de dónde sale cada constante; 'calibrada' = se ajustó con la captura del Año 12 (no se puede verificar contra otra fuente).",
+ "anio": 12,
+ "regiones": [
+  "na",
+  "ea",
+  "ap",
+  "la"
+ ],
+ "plantas": [
+  "na",
+  "ea",
+  "ap",
+  "la"
+ ],
+ "plantasConOperacion": [
+  "na",
+  "ap"
+ ],
+ "expectativas": {
+  "eps": {
+   "11": 2.5,
+   "12": 3,
+   "13": 3.5,
+   "14": 4,
+   "15": 4.5,
+   "16": 5.25,
+   "17": 6,
+   "18": 7,
+   "19": 8.5,
+   "20": 10
+  },
+  "roe": {
+   "11": 21,
+   "12": 22,
+   "13": 23,
+   "14": 24,
+   "15": 25,
+   "16": 26,
+   "17": 27,
+   "18": 28,
+   "19": 29,
+   "20": 30
+  },
+  "precioAccion": {
+   "11": 40,
+   "12": 50,
+   "13": 65,
+   "14": 80,
+   "15": 100,
+   "16": 125,
+   "17": 150,
+   "18": 180,
+   "19": 215,
+   "20": 250
+  },
+  "credito": {
+   "11": "B+",
+   "12": "B+",
+   "13": "B+",
+   "14": "A-",
+   "15": "A-",
+   "16": "A-",
+   "17": "A",
+   "18": "A",
+   "19": "A",
+   "20": "A"
+  },
+  "imagen": {
+   "11": 70,
+   "12": 72,
+   "13": 72,
+   "14": 75,
+   "15": 75,
+   "16": 77,
+   "17": 77,
+   "18": 80,
+   "19": 80,
+   "20": 80
+  }
+ },
+ "escalaCredito": [
+  "D",
+  "C-",
+  "C",
+  "C+",
+  "B-",
+  "B",
+  "B+",
+  "A-",
+  "A",
+  "A+"
+ ],
+ "acciones": {
+  "precio": 25.72,
+  "enCirculacionInicio": 20000,
+  "maxEmision": 5000,
+  "maxRecompra": 450,
+  "dividendoAnterior": 0,
+  "_nota": "Precio 25.72 = Stock Price Y11 de la Compañía A (FIR pág. 2)."
+ },
+ "financiero": {
+  "impuesto": 0.3,
+  "interesSobreCaja": 0.029,
+  "tasaSobregiro": 0.089,
+  "tasaSobregiroAnterior": 0.099,
+  "prestamosNuevos": {
+   "1": 0.069,
+   "5": 0.074,
+   "10": 0.079
+  },
+  "prestamosExistentes": [
+   {
+    "id": 1,
+    "anioInicio": 4,
+    "principalOriginal": 60000,
+    "tasa": 0.082,
+    "plazo": 10,
+    "saldo": 18000,
+    "pagoAnual": 6000
+   },
+   {
+    "id": 2,
+    "anioInicio": 9,
+    "principalOriginal": 99000,
+    "tasa": 0.077,
+    "plazo": 10,
+    "saldo": 79200,
+    "pagoAnual": 9900
+   }
+  ],
+  "patrimonioMinimo": 100000,
+  "tasaRiesgoDefault": null
+ },
+ "balanceY11": {
+  "caja": 54793,
+  "cuentasPorCobrar": 84386,
+  "inventarios": 6766,
+  "activoFijoNeto": 225700,
+  "construccionEnProceso": 0,
+  "cuentasPorPagar": 19408,
+  "prestamo1Anio": 0,
+  "porcionCorrienteLP": 15900,
+  "sobregiro": 0,
+  "prestamosLP": 81300,
+  "capitalComun": 20000,
+  "capitalAdicional": 110000,
+  "utilidadesRetenidas": 125037,
+  "patrimonio": 255037,
+  "patrimonioInicioY11": 210029
+ },
+ "reglasBalance": {
+  "cuentasPorCobrarFraccion": 0.25,
+  "_cxc": "AR = 25% de (ingresos mayoreo + marca privada) — Y11: 337,545/4 = 84,386; Y12: 327,867/4 = 81,967 (coincide con Receipts 469,815).",
+  "cuentasPorPagarFraccion": 0.25,
+  "_cxp": "AP = 25% de los materiales del año — Y11: 77,633/4 = 19,408."
+ },
+ "anterior": {
+  "inventario": {
+   "na": {
+    "pares": 75,
+    "modelos": 200,
+    "sq": 4.9,
+    "costo": 1988
+   },
+   "ea": {
+    "pares": 64,
+    "modelos": 200,
+    "sq": 4.7,
+    "costo": 2060
+   },
+   "ap": {
+    "pares": 48,
+    "modelos": 200,
+    "sq": 4.4,
+    "costo": 1095
+   },
+   "la": {
+    "pares": 48,
+    "modelos": 200,
+    "sq": 4.4,
+    "costo": 1623
+   },
+   "_nota": "Pares, modelos y S/Q: pantalla Distribution (Inventory Left Over). Costo: COR Y11 \"Cost of Ending Year 11 Inventory\"."
+  },
+  "trabajo": {
+   "na": {
+    "baseSalario": 35020,
+    "incentivo": 4660,
+    "fringe": 2000,
+    "regular": 41680,
+    "overtime": 6618,
+    "total": 48298,
+    "incentivoPct": 11.2,
+    "productividad": 4965,
+    "trabajadores": 806,
+    "supervisores": 16,
+    "supervisorSalario": 63000,
+    "bpAcumulado": 1600,
+    "industria": {
+     "baseSalario": 34793,
+     "incentivo": 4650,
+     "fringe": 2839,
+     "regular": 42282,
+     "overtime": 7200,
+     "total": 49482,
+     "incentivoPct": 11,
+     "productividad": 5023,
+     "supervisorSalario": 60700
+    }
+   },
+   "ea": {
+    "baseSalario": 0,
+    "incentivo": 0,
+    "fringe": 0,
+    "regular": 0,
+    "overtime": 0,
+    "total": 0,
+    "incentivoPct": 0,
+    "productividad": 0,
+    "trabajadores": 0,
+    "supervisores": 0,
+    "supervisorSalario": 0,
+    "bpAcumulado": 0,
+    "industria": {
+     "baseSalario": 20604,
+     "incentivo": 2790,
+     "fringe": 1800,
+     "regular": 25194,
+     "overtime": 0,
+     "total": 25194,
+     "incentivoPct": 11.1,
+     "productividad": 3500,
+     "supervisorSalario": 36360
+    }
+   },
+   "ap": {
+    "baseSalario": 12360,
+    "incentivo": 2413,
+    "fringe": 2000,
+    "regular": 16773,
+    "overtime": 3630,
+    "total": 20403,
+    "incentivoPct": 14.4,
+    "productividad": 3528,
+    "trabajadores": 1134,
+    "supervisores": 23,
+    "supervisorSalario": 26250,
+    "bpAcumulado": 1400,
+    "industria": {
+     "baseSalario": 12200,
+     "incentivo": 1573,
+     "fringe": 1613,
+     "regular": 15386,
+     "overtime": 2373,
+     "total": 17759,
+     "incentivoPct": 10.2,
+     "productividad": 3419,
+     "supervisorSalario": 25208
+    }
+   },
+   "la": {
+    "baseSalario": 0,
+    "incentivo": 0,
+    "fringe": 0,
+    "regular": 0,
+    "overtime": 0,
+    "total": 0,
+    "incentivoPct": 0,
+    "productividad": 0,
+    "trabajadores": 0,
+    "supervisores": 0,
+    "supervisorSalario": 0,
+    "bpAcumulado": 0,
+    "industria": {
+     "baseSalario": 12120,
+     "incentivo": 1574,
+     "fringe": 1500,
+     "regular": 15194,
+     "overtime": 0,
+     "total": 15194,
+     "incentivoPct": 10.4,
+     "productividad": 3500,
+     "supervisorSalario": 25250
+    }
+   }
+  },
+  "salarioMinimo": {
+   "na": 34340,
+   "ea": 20604,
+   "ap": 12120,
+   "la": 12120
+  },
+  "salarioSupervisorMinimo": {
+   "na": 60600,
+   "ea": 36360,
+   "ap": 25250,
+   "la": 25250
+  },
+  "mercado": {
+   "internet": {
+    "pares": {
+     "na": 506,
+     "ea": 390,
+     "ap": 281,
+     "la": 326
+    },
+    "cuota": {
+     "na": 25.3,
+     "ea": 20.4,
+     "ap": 18.6,
+     "la": 22.9
+    },
+    "precio": {
+     "na": 67,
+     "ea": 72,
+     "ap": 67,
+     "la": 72
+    }
+   },
+   "mayoreo": {
+    "pares": {
+     "na": 1934,
+     "ea": 1690,
+     "ap": 1283,
+     "la": 1238
+    },
+    "demanda": {
+     "na": 2696,
+     "ea": 2080,
+     "ap": 1652,
+     "la": 1647
+    },
+    "cuota": {
+     "na": 23.5,
+     "ea": 20.4,
+     "ap": 21.2,
+     "la": 21.3
+    },
+    "cuotaVentas": {
+     "na": 16.9,
+     "ea": 16.6,
+     "ap": 18.2,
+     "la": 17.8
+    },
+    "precio": {
+     "na": 48,
+     "ea": 53,
+     "ap": 48,
+     "la": 53
+    },
+    "tiendas": {
+     "na": 1000,
+     "ea": 1000,
+     "ap": 700,
+     "la": 700
+    },
+    "disponibleVenta": {
+     "na": 2009,
+     "ea": 1754,
+     "ap": 1331,
+     "la": 1286
+    },
+    "inventarioRequerido": {
+     "na": 75,
+     "ea": 64,
+     "ap": 48,
+     "la": 48
+    },
+    "excedente": {
+     "na": -762,
+     "ea": -390,
+     "ap": -369,
+     "la": -409
+    }
+   },
+   "imagen": 74,
+   "imagenIndustria": 67,
+   "publicidadMarca": {
+    "na": 10000,
+    "ea": 9000,
+    "ap": 8000,
+    "la": 7500
+   },
+   "buscador": {
+    "na": 5000,
+    "ea": 4500,
+    "ap": 4000,
+    "la": 4000
+   },
+   "apoyoMinoristas": {
+    "na": 4000,
+    "ea": 4000,
+    "ap": 2750,
+    "la": 2750
+   },
+   "rebate": 5,
+   "entregaSemanas": 3,
+   "envioGratis": "No",
+   "sqPonderado": {
+    "na": 5.2,
+    "ea": 5,
+    "ap": 4.7,
+    "la": 4.7
+   },
+   "modelos": {
+    "na": 200,
+    "ea": 200,
+    "ap": 200,
+    "la": 200
+   }
+  }
+ },
+ "constantes": {
+  "produccion": {
+   "_nota": "Constantes de producción observadas en el Año 11 y/o Año 12.",
+   "overtimeMaxPct": 0.2,
+   "preciosMaterialesBase": {
+    "estandar": 6,
+    "superior": 12
+   },
+   "preciosMaterialesY11": {
+    "estandar": 5.92,
+    "superior": 12.62
+   },
+   "descuentoMaterialesBP": {
+    "valor": 0.00799,
+    "origen": "calibrada: costo de materiales por par 8.5313 en N.A. y A-P (34,407/4,033 y 36,249/4,249) frente a 8.600 sin descuento; la pantalla muestra Std -0.05 / Sup -0.10 (≈0.8%). La fórmula con el BP acumulado no se conoce.",
+    "estimado": true
+   },
+   "setup": {
+    "marca": {
+     "na": 4500,
+     "ea": 0,
+     "ap": 4500,
+     "la": 0
+    },
+    "marcaPL": {
+     "na": 500,
+     "ea": 0,
+     "ap": 500,
+     "la": 0
+    },
+    "origen": "observada: COR Y11 y pantalla Y12 con 200 modelos (marca) y 100 (marca privada). No se conoce cómo cambia con el número de modelos.",
+    "estimado": true
+   },
+   "mantenimientoTotal": {
+    "valor": {
+     "na": 3278,
+     "ea": 0,
+     "ap": 4212,
+     "la": 0
+    },
+    "origen": "calibrada: mantenimiento de marca de la captura (2,962 y 3,813) ÷ su participación en pares; coincide con el costo por par de marca privada 27.72 / 24.00.",
+    "estimado": true
+   },
+   "depreciacion": {
+    "espacio": 0.025,
+    "equipo": 0.1
+   },
+   "costoEquipo": {
+    "nuevo": 20,
+    "reacondicionado": 14.4,
+    "origen": "COR Y11: 80,000÷4,000 y 57,600÷4,000"
+   },
+   "costoEspacioPorPar": 19.2,
+   "opcionesMejora": {
+    "A": {
+     "nombre": "Equipo especial para reducir 50% el rechazo",
+     "costoPorParCapacidad": 2.5
+    },
+    "B": {
+     "nombre": "Layout para reducir 50% el costo de montaje",
+     "costoPorParCapacidad": 1.6
+    },
+    "C": {
+     "nombre": "Equipo especial para subir 1 estrella el S/Q",
+     "costoPorParCapacidad": 4.8
+    },
+    "D": {
+     "nombre": "Producción con robots, +50% de productividad",
+     "costoPorParCapacidad": 14.4
+    },
+    "origen": "pantalla Production Facilities: 10,000 / 6,400 / 19,200 / 57,600 con 4,000 pares de equipo"
+   },
+   "espacioMinimoConstruccion": 0
+  },
+  "logistica": {
+   "fletePorParDestino": {
+    "na": 1,
+    "ea": 2,
+    "ap": 1,
+    "la": 2
+   },
+   "arancelPorParDestino": {
+    "na": null,
+    "ea": 6,
+    "ap": null,
+    "la": 10
+   },
+   "_arancel": "Arancel observado solo para E-A (6.00) y L.A. (10.00). Para N.A. y A-P no se observó ninguna importación: null = sin dato, el motor usa 0 y avisa.",
+   "almacenajePorPar": 0.5,
+   "arriendoAlmacen": 1000,
+   "empaqueInternet": 12.5,
+   "empaqueMayoreoPorPar": {
+    "valor": {
+     "na": 3.534,
+     "ea": 3.605,
+     "ap": 3.803,
+     "la": 3.844
+    },
+    "origen": "calibrada con la captura Y12 (Y11: 3.517, 3.592, 3.779, 3.808). No se sabe qué lo hace subir.",
+    "estimado": true
+   },
+   "envioAutomatico": "Los pares sin enviar se reparten por partes iguales entre los 4 almacenes (el sobrante cae en los últimos); cada almacén toma primero de su planta, luego N.A. y A-P.",
+   "cambioCostoEntrante": {
+    "valor": {
+     "na": 0,
+     "ea": 150,
+     "ap": 0,
+     "la": -7
+    },
+    "origen": "observada en la captura Y12 (ajuste de tipo de cambio sobre pares entrantes)",
+    "estimado": true
+   }
+  },
+  "mercadeo": {
+   "sitioWebPorRegion": 1150,
+   "tarifaEnvioCliente": 12.5,
+   "redencionRebate": 0.25,
+   "entregaPorPar": {
+    "1": null,
+    "2": null,
+    "3": 0.75,
+    "4": null,
+    "_nota": "Solo se observó 3 semanas = $0.75 por par."
+   },
+   "cambioIngresosPct": {
+    "na": 0,
+    "ea": -0.0027,
+    "ap": 0,
+    "la": 0
+   },
+   "admin": {
+    "ejecutivos": 5150,
+    "crecimientoEjecutivos": 0.03,
+    "corporativo": 10000,
+    "origen": "COR Y11: 5,150 y 10,000; Y12 suma 15,304 = 5,150×1.03 + 10,000"
+   }
+  },
+  "marcaPrivada": {
+   "fletePorPar": {
+    "na": 1,
+    "ea": 2,
+    "ap": 1,
+    "la": 2
+   },
+   "arancelPorPar": {
+    "na": 0,
+    "ea": 6,
+    "ap": 0,
+    "la": 10
+   },
+   "empaquePorPar": 1,
+   "minimoSQ": 3,
+   "descuentoMinimoVsMayoreo": 10,
+   "cambioCostoPct": {
+    "na": 0,
+    "ea": 0.0027,
+    "ap": 0,
+    "la": -0.0002
+   },
+   "_cc": "observada: +15 y -1 (miles) sobre costo de producción 5,599 y 4,872",
+   "cambioIngresosPct": {
+    "na": 0,
+    "ea": -0.0027,
+    "ap": 0,
+    "la": 0
+   }
+  },
+  "ciudadania": {
+   "empaqueReciclado": {
+    "porPar": 0.15
+   },
+   "eficienciaEnergetica": {
+    "nota": "inversión por planta y por millón de pares de capacidad; depreciada al 10% anual"
+   },
+   "etica": {
+    "anual": 400
+   },
+   "cafeteria": {
+    "inversion": 2500,
+    "anualPorPlanta": 600,
+    "paresPorObrero": 100
+   },
+   "seguridad": {
+    "inversion": 3000,
+    "anualPorPlanta": 500,
+    "paresPorObrero": 100
+   },
+   "codigoProveedores": {
+    "anualPorPlanta": 750
+   },
+   "origen": "Resumen propio de lo que dice la pantalla (no se copia el texto). Sin verificar contra números: todo en cero en las decisiones guardadas."
+  }
+ },
+ "listas": {
+  "compensation": {
+   "pctCambioBase": {
+    "tipo": "lista",
+    "opciones": []
+   },
+   "incentivo": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 8,
+    "paso": 0.25
+   },
+   "fringe": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 8000,
+    "paso": 250
+   },
+   "bpTraining": {
+    "tipo": "lista",
+    "opciones": [
+     0,
+     200,
+     400,
+     600,
+     800,
+     1000,
+     1200,
+     1400,
+     1600,
+     1800,
+     2000,
+     2200,
+     2400,
+     2600,
+     2800,
+     3000,
+     3250,
+     3500,
+     3750,
+     4000,
+     4250,
+     4500,
+     4750,
+     5000,
+     5250,
+     5500,
+     5750,
+     6000,
+     6250,
+     6500,
+     6750,
+     7000,
+     7250,
+     7500
+    ]
+   },
+   "ratioSupervisores": {
+    "tipo": "lista",
+    "opciones": [
+     0,
+     10,
+     15,
+     20,
+     25,
+     30,
+     35,
+     40,
+     45,
+     50
+    ]
+   },
+   "pctCambioSupervisor": {
+    "tipo": "lista",
+    "opciones": []
+   }
+  },
+  "brandedProduction": {
+   "superiorPct": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 100,
+    "paso": 2
+   },
+   "modelos": {
+    "tipo": "rango",
+    "min": 50,
+    "max": 500,
+    "paso": 50
+   },
+   "styling": {
+    "tipo": "lista",
+    "opciones": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     37,
+     40,
+     43,
+     46,
+     49,
+     52,
+     55,
+     58,
+     61,
+     64,
+     67,
+     70,
+     73,
+     76,
+     79,
+     82,
+     85,
+     88,
+     91,
+     94,
+     97,
+     100
+    ]
+   },
+   "tqm": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 5,
+    "paso": 0.1
+   },
+   "precioEstandar": {
+    "tipo": "rango",
+    "min": 4.92,
+    "max": 6.92,
+    "paso": 0.1
+   },
+   "precioSuperior": {
+    "tipo": "rango",
+    "min": 11.62,
+    "max": 13.62,
+    "paso": 0.1
+   },
+   "pares": {
+    "tipo": "numero",
+    "min": 0
+   }
+  },
+  "productionFacilities": {
+   "compra": {
+    "na": {
+     "tipo": "rango",
+     "min": 0,
+     "max": 1000,
+     "paso": 250
+    },
+    "ap": {
+     "tipo": "rango",
+     "min": 0,
+     "max": 2000,
+     "paso": 250
+    },
+    "nota": "hasta el espacio libre de la planta; depende del estado"
+   },
+   "venta": {
+    "na": {
+     "tipo": "rango",
+     "min": 0,
+     "max": 4000,
+     "paso": 250
+    },
+    "ap": {
+     "tipo": "rango",
+     "min": 0,
+     "max": 4000,
+     "paso": 250
+    },
+    "nota": "hasta el equipo instalado; depende del estado"
+   },
+   "opciones": {
+    "tipo": "lista",
+    "opciones": [
+     "No",
+     "Yes"
+    ]
+   },
+   "construccion": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 5000,
+    "paso": 1000
+   }
+  },
+  "distribution": {
+   "envios": {
+    "tipo": "numero",
+    "min": 0
+   },
+   "liquidacionPct": {
+    "tipo": "lista",
+    "opciones": [
+     0,
+     25,
+     50,
+     75,
+     100
+    ]
+   }
+  },
+  "internetMarketing": {
+   "buscador": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 20000,
+    "paso": 250
+   },
+   "envioGratis": {
+    "tipo": "lista",
+    "opciones": [
+     "No",
+     "Yes"
+    ]
+   },
+   "precio": {
+    "tipo": "numero",
+    "min": 0
+   },
+   "competencia": {
+    "_nota": "Supuestos sobre la competencia: la lista se centra en el promedio de la industria del año anterior, ±10 pasos.",
+    "precio": {
+     "na": {
+      "tipo": "rango",
+      "min": 85.17,
+      "max": 105.17,
+      "paso": 1
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 74.17,
+      "max": 94.17,
+      "paso": 1
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 65.83,
+      "max": 85.83,
+      "paso": 1
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 79.67,
+      "max": 99.67,
+      "paso": 1
+     }
+    },
+    "buscador": {
+     "na": {
+      "tipo": "rango",
+      "min": 2500,
+      "max": 7500,
+      "paso": 250
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 2000,
+      "max": 7000,
+      "paso": 250
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 1500,
+      "max": 6500,
+      "paso": 250
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 1500,
+      "max": 6500,
+      "paso": 250
+     }
+    },
+    "envioGratis": {
+     "tipo": "lista",
+     "opciones": [
+      "None",
+      "Few",
+      "Some",
+      "Most",
+      "All"
+     ]
+    }
+   }
+  },
+  "wholesaleMarketing": {
+   "precio": {
+    "tipo": "numero",
+    "min": 0
+   },
+   "publicidad": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 30000,
+    "paso": 500
+   },
+   "rebate": {
+    "tipo": "lista",
+    "opciones": [
+     0,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   "entrega": {
+    "tipo": "lista",
+    "opciones": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "apoyoMinoristas": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 10000,
+    "paso": 250
+   },
+   "competencia": {
+    "sq": {
+     "na": {
+      "tipo": "rango",
+      "min": 3.5,
+      "max": 5.5,
+      "paso": 0.2
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 3.3,
+      "max": 5.3,
+      "paso": 0.2
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 3,
+      "max": 5,
+      "paso": 0.2
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 3.3,
+      "max": 5.3,
+      "paso": 0.2
+     }
+    },
+    "modelos": {
+     "na": {
+      "tipo": "rango",
+      "min": 84,
+      "max": 284,
+      "paso": 20
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 96,
+      "max": 296,
+      "paso": 20
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 116,
+      "max": 316,
+      "paso": 20
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 84,
+      "max": 284,
+      "paso": 20
+     }
+    },
+    "precio": {
+     "na": {
+      "tipo": "rango",
+      "min": 50.67,
+      "max": 70.67,
+      "paso": 1
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 50.83,
+      "max": 70.83,
+      "paso": 1
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 47.83,
+      "max": 67.83,
+      "paso": 1
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 51.17,
+      "max": 71.17,
+      "paso": 1
+     }
+    },
+    "publicidad": {
+     "na": {
+      "tipo": "rango",
+      "min": 7500,
+      "max": 13500,
+      "paso": 250
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 6500,
+      "max": 12500,
+      "paso": 250
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 5500,
+      "max": 11500,
+      "paso": 250
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 5000,
+      "max": 11000,
+      "paso": 250
+     }
+    },
+    "rebate": {
+     "na": {
+      "tipo": "rango",
+      "min": 3,
+      "max": 7,
+      "paso": 0.4
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 3,
+      "max": 7,
+      "paso": 0.4
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 3,
+      "max": 7,
+      "paso": 0.4
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 3,
+      "max": 7,
+      "paso": 0.4
+     }
+    },
+    "entrega": {
+     "na": {
+      "tipo": "rango",
+      "min": 1.7,
+      "max": 3.7,
+      "paso": 0.2
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 2,
+      "max": 4,
+      "paso": 0.2
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 1.8,
+      "max": 3.8,
+      "paso": 0.2
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 1.8,
+      "max": 3.8,
+      "paso": 0.2
+     }
+    },
+    "apoyo": {
+     "na": {
+      "tipo": "rango",
+      "min": 3500,
+      "max": 5000,
+      "paso": 100
+     },
+     "ea": {
+      "tipo": "rango",
+      "min": 3500,
+      "max": 5000,
+      "paso": 100
+     },
+     "ap": {
+      "tipo": "rango",
+      "min": 2250,
+      "max": 3750,
+      "paso": 100
+     },
+     "la": {
+      "tipo": "rango",
+      "min": 2250,
+      "max": 3750,
+      "paso": 100
+     }
+    }
+   }
+  },
+  "privateLabel": {
+   "superiorPct": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 100,
+    "paso": 2
+   },
+   "styling": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 50,
+    "paso": 2
+   },
+   "envios": {
+    "tipo": "numero",
+    "min": 0
+   },
+   "precio": {
+    "tipo": "numero",
+    "min": 0
+   },
+   "incorporar": {
+    "tipo": "lista",
+    "opciones": [
+     "No",
+     "Yes"
+    ]
+   }
+  },
+  "celebrities": {
+   "oferta": {
+    "tipo": "numero",
+    "min": 0
+   }
+  },
+  "corporateCitizenship": {
+   "si_no": {
+    "tipo": "lista",
+    "opciones": [
+     "No",
+     "Yes"
+    ]
+   },
+   "energia": {
+    "tipo": "lista",
+    "opciones": [
+     0,
+     50,
+     75,
+     100,
+     125,
+     150,
+     175,
+     200,
+     225,
+     250,
+     275,
+     300,
+     325,
+     350,
+     375,
+     400,
+     425,
+     450,
+     475,
+     500
+    ]
+   },
+   "donacion": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 10000,
+    "paso": 1000
+   },
+   "donacionPct": {
+    "tipo": "rango",
+    "min": 0,
+    "max": 10,
+    "paso": 1
+   }
+  },
+  "finance": {
+   "prestamo": {
+    "tipo": "numero",
+    "min": 0
+   },
+   "emision": {
+    "min": 0,
+    "max": 5000
+   },
+   "recompra": {
+    "min": 0,
+    "max": 450
+   },
+   "dividendo": {
+    "tipo": "numero",
+    "min": 0
+   },
+   "pagoAnticipado": {
+    "tipo": "lista",
+    "opciones": [
+     "None",
+     "#1 $12,000k @ 8.2%",
+     "#2 $69,300k @ 7.7%"
+    ]
+   }
+  }
+ },
+ "competencia": {
+  "_nota": "Promedios de la industria del Año 11 (FIR páginas 4, 6, 7 y 8; Comparative Efforts). Quedan fijos.",
+  "internet": {
+   "precio": {
+    "na": 95.17,
+    "ea": 84.17,
+    "ap": 75.83,
+    "la": 89.67
+   },
+   "buscador": {
+    "na": 5000,
+    "ea": 4500,
+    "ap": 4000,
+    "la": 4000
+   },
+   "sq": {
+    "na": 4.5,
+    "ea": 4.3,
+    "ap": 4,
+    "la": 4.3
+   },
+   "modelos": {
+    "na": 184,
+    "ea": 196,
+    "ap": 216,
+    "la": 184
+   },
+   "publicidadMarca": {
+    "na": 10000,
+    "ea": 9000,
+    "ap": 8000,
+    "la": 7500
+   },
+   "apelacionCelebridad": {
+    "na": 65,
+    "ea": 58,
+    "ap": 58,
+    "la": 54
+   },
+   "reputacion": 67
+  },
+  "mayoreo": {
+   "precio": {
+    "na": 60.67,
+    "ea": 60.83,
+    "ap": 57.83,
+    "la": 61.17
+   },
+   "sq": {
+    "na": 4.5,
+    "ea": 4.3,
+    "ap": 4,
+    "la": 4.3
+   },
+   "modelos": {
+    "na": 184,
+    "ea": 196,
+    "ap": 216,
+    "la": 184
+   },
+   "publicidad": {
+    "na": 10000,
+    "ea": 9000,
+    "ap": 8000,
+    "la": 7500
+   },
+   "rebate": 5,
+   "entrega": {
+    "na": 2.7,
+    "ea": 3,
+    "ap": 2.8,
+    "la": 2.8
+   },
+   "apoyo": {
+    "na": 4000,
+    "ea": 4000,
+    "ap": 2750,
+    "la": 2750
+   },
+   "tiendas": {
+    "na": 1142,
+    "ea": 1004,
+    "ap": 871,
+    "la": 751
+   }
+  },
+  "demandaProyectada": {
+   "marca": {
+    "12": {
+     "na": 14454,
+     "ea": 12842,
+     "ap": 10182,
+     "la": 10155
+    },
+    "13": {
+     "na": 15319,
+     "ea": 13613,
+     "ap": 11203,
+     "la": 11173
+    },
+    "14": {
+     "na": 16239,
+     "ea": 14430,
+     "ap": 12325,
+     "la": 12292
+    }
+   },
+   "marcaPrivada": {
+    "12": {
+     "na": 1476,
+     "ea": 1476,
+     "ap": 1530,
+     "la": 1530
+    },
+    "13": {
+     "na": 1638,
+     "ea": 1638,
+     "ap": 1728,
+     "la": 1728
+    },
+    "14": {
+     "na": 1818,
+     "ea": 1818,
+     "ap": 1950,
+     "la": 1950
+    }
+   }
+  },
+  "empresas": {
+   "A": "Compañía A",
+   "B": "B",
+   "C": "C",
+   "D": "D",
+   "E": "E",
+   "F": "F"
+  },
+  "celebridades": [
+   {
+    "nombre": "Harry Kane",
+    "apelacion": {
+     "na": 85,
+     "ea": 65,
+     "ap": 60,
+     "la": 40
+    },
+    "firmadoPor": "C",
+    "monto": 2000,
+    "duracion": 2,
+    "disponible": "Year 13",
+    "ofertas": {
+     "n": 1,
+     "mayor": "2,000 (C)",
+     "segunda": 0,
+     "tercera": 0
+    }
+   },
+   {
+    "nombre": "Juan Soto",
+    "apelacion": {
+     "na": 100,
+     "ea": 70,
+     "ap": 65,
+     "la": 75
+    },
+    "firmadoPor": "C",
+    "monto": 5000,
+    "duracion": 2,
+    "disponible": "Year 13",
+    "ofertas": {
+     "n": 3,
+     "mayor": "5,000 (C)",
+     "segunda": "3,500 (F)",
+     "tercera": "500 (E)"
+    }
+   },
+   {
+    "nombre": "Kylian Mbappé",
+    "apelacion": {
+     "na": 70,
+     "ea": 100,
+     "ap": 70,
+     "la": 55
+    },
+    "firmadoPor": "E",
+    "monto": 1000,
+    "duracion": 2,
+    "disponible": "Year 13",
+    "ofertas": {
+     "n": 2,
+     "mayor": "1,000 (E)",
+     "segunda": "1,000 (C)",
+     "tercera": 0
+    }
+   },
+   {
+    "nombre": "Bruno Mars",
+    "apelacion": {
+     "na": 60,
+     "ea": 50,
+     "ap": 60,
+     "la": 95
+    },
+    "firmadoPor": null,
+    "monto": 0,
+    "duracion": 2,
+    "disponible": "NOW",
+    "ofertas": {
+     "n": 0
+    }
+   },
+   {
+    "nombre": "Yordan Alvarez",
+    "apelacion": {
+     "na": 40,
+     "ea": 85,
+     "ap": 60,
+     "la": 100
+    },
+    "firmadoPor": null,
+    "monto": 0,
+    "duracion": 3,
+    "disponible": "NOW",
+    "ofertas": {
+     "n": 0
+    }
+   },
+   {
+    "nombre": "Luka Dončić",
+    "apelacion": {
+     "na": 60,
+     "ea": 45,
+     "ap": 100,
+     "la": 65
+    },
+    "firmadoPor": "F",
+    "monto": 1500,
+    "duracion": 3,
+    "disponible": "Year 14",
+    "ofertas": {
+     "n": 3,
+     "mayor": "1,500 (F)",
+     "segunda": "1,000 (C)",
+     "tercera": "500 (E)"
+    }
+   },
+   {
+    "nombre": "Skatelyn Park",
+    "apelacion": {
+     "na": 75,
+     "ea": 80,
+     "ap": 95,
+     "la": 60
+    },
+    "firmadoPor": null,
+    "monto": 0,
+    "duracion": 3,
+    "disponible": "NOW",
+    "ofertas": {
+     "n": 0
+    }
+   },
+   {
+    "nombre": "Lionel Messi",
+    "apelacion": {
+     "na": 75,
+     "ea": 70,
+     "ap": 55,
+     "la": 90
+    },
+    "firmadoPor": "E",
+    "monto": 1000,
+    "duracion": 3,
+    "disponible": "Year 14",
+    "ofertas": {
+     "n": 2,
+     "mayor": "1,000 (E)",
+     "segunda": "1,000 (C)",
+     "tercera": 0
+    }
+   }
+  ],
+  "ciudadaniaIndustria": {
+   "y10": {
+    "altoK": 0,
+    "promK": 0,
+    "bajoK": 0
+   },
+   "y11": {
+    "altoK": 1488,
+    "promK": 248,
+    "bajoK": 0,
+    "altoPorPar": 0.21,
+    "promPorPar": 0.04
+   }
+  }
+ },
+ "instalaciones": {
+  "na": {
+   "espacio": 5000,
+   "equipo": 4000,
+   "equipoNuevoPct": 100,
+   "espacioBruto": 96000,
+   "equipoBruto": 80000,
+   "depAcumEspacio": 19500,
+   "depAcumEquipo": 48000,
+   "construccionY11": 0
+  },
+  "ea": {
+   "espacio": 0,
+   "equipo": 0,
+   "equipoNuevoPct": 0,
+   "espacioBruto": 0,
+   "equipoBruto": 0,
+   "depAcumEspacio": 0,
+   "depAcumEquipo": 0,
+   "construccionY11": 0
+  },
+  "ap": {
+   "espacio": 6000,
+   "equipo": 4000,
+   "equipoNuevoPct": 0,
+   "espacioBruto": 114000,
+   "equipoBruto": 57600,
+   "depAcumEspacio": 12350,
+   "depAcumEquipo": 23040,
+   "construccionY11": 0
+  },
+  "la": {
+   "espacio": 0,
+   "equipo": 0,
+   "equipoNuevoPct": 0,
+   "espacioBruto": 0,
+   "equipoBruto": 0,
+   "depAcumEspacio": 0,
+   "depAcumEquipo": 0,
+   "construccionY11": 0
+  },
+  "_nota": "COR Y11 Facilities and Equipment. Espacio: 19.2 por par de capacidad. Equipo: nuevo 20.0, reacondicionado 14.4 por par."
+ },
+ "informeY11": {
+  "estadoResultados": {
+   "ingresosInternet": 123069,
+   "ingresosMayoreo": 309600,
+   "ingresosMarcaPrivada": 27945,
+   "ingresosTotal": 460614,
+   "costoVentas": 245571,
+   "almacen": 46145,
+   "mercadeo": 80743,
+   "administrativos": 15150,
+   "utilidadOperativa": 73005,
+   "interesNeto": 8708,
+   "impuestos": 19289,
+   "utilidadNeta": 45008,
+   "eps": 2.25,
+   "dps": 0
+  },
+  "indicadores": {
+   "credito": "A-",
+   "imagen": 74,
+   "roe": 19.4,
+   "coberturaIntereses": 8.38,
+   "deudaActivos": 0.31,
+   "riesgoDefault": 4.03,
+   "flujoOperativo": 64018
+  },
+  "precioAccion": 25.72,
+  "paresMarcaPrivadaVendidosY11": {
+   "na": 202,
+   "ea": 202,
+   "ap": 203,
+   "la": 203
+  }
+ },
+ "estimadosPorDefecto": {
+  "_nota": "Entradas manuales (no se calculan): copiadas de las capturas del Año 12. El motor las marca estimado:true.",
+  "demanda": {
+   "paresInternet": {
+    "na": 570,
+    "ea": 431,
+    "ap": 322,
+    "la": 382
+   },
+   "demandaMayoreo": {
+    "na": 3026,
+    "ea": 2332,
+    "ap": 1898,
+    "la": 1837
+   },
+   "tiendas": {
+    "na": 1409,
+    "ea": 1291,
+    "ap": 1071,
+    "la": 840
+   },
+   "volumenInternetRegional": {
+    "na": 2253,
+    "ea": 1912,
+    "ap": 1769,
+    "la": 1661
+   },
+   "_vol": "Volumen regional = pares ÷ cuota proyectada de la captura (570/25.3%, 431/20.1%, 322/18.2%, 382/23.0%); sirve solo para recalcular la cuota.",
+   "volumenMayoreoRegional": {
+    "na": 12008,
+    "ea": 10648,
+    "ap": 8436,
+    "la": 8427
+   }
+  }
+ },
+ "capturas": {
+  "fecha": "2026-12-01",
+  "nota": "Todo en datos/y12/crudo/"
+ }
+}

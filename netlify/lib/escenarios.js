@@ -107,6 +107,8 @@ export async function manejarEscenarios(request, { env, almacen, ahora = () => n
     if (fallo) return fallo;
     const origen = await leer(id);
     if (!origen) return error(404, 'No encontrado.');
+    const { blobs } = await almacen.list({ prefix: PREFIJO });
+    if (blobs.length >= MAX_ESCENARIOS) return error(409, 'Se alcanzó el máximo de escenarios. Borre alguno.');
     const autor = texto(datos.autor, MAX_AUTOR);
     const nombre = texto(datos.nombre ?? `${origen.nombre} (copia)`, MAX_NOMBRE);
     if (!autor) return error(400, `El autor es obligatorio (máximo ${MAX_AUTOR} caracteres).`);
