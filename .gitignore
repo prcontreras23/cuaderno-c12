@@ -4,3 +4,6 @@ node_modules/
 .netlify/
 .env
 .env.*
+.env.local
+sitio/motor/
+sitio/escenarios/

@@ -1,0 +1,1019 @@
+{
+ "id": "corporateCitizenship",
+ "titulo": "Corporate Citizenship",
+ "conteos": {
+  "sel": 8,
+  "inp": 0,
+  "tablas": 5,
+  "fuera": 0
+ },
+ "listas": {
+  "L1": [
+   "No",
+   "Yes"
+  ],
+  "L2": [
+   "0",
+   "50",
+   "75",
+   "100",
+   "125",
+   "150",
+   "175",
+   "200",
+   "225",
+   "250",
+   "275",
+   "300",
+   "325",
+   "350",
+   "375",
+   "400",
+   "425",
+   "450",
+   "475",
+   "500"
+  ],
+  "L3": [
+   "0",
+   "1000",
+   "2000",
+   "3000",
+   "4000",
+   "5000",
+   "6000",
+   "7000",
+   "8000",
+   "9000",
+   "10000"
+  ],
+  "L4": [
+   "0%",
+   "1%",
+   "2%",
+   "3%",
+   "4%",
+   "5%",
+   "6%",
+   "7%",
+   "8%",
+   "9%",
+   "10%"
+  ]
+ },
+ "tablas": [
+  {
+   "titulo": "CSRC Initiatives (decisiones)",
+   "ancho": 3,
+   "filas": [
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Use of Recycled Boxing / Packaging"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "efecto: +$0.15 por par en empaque"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Energy Efficiency Initiatives ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$ ",
+        {
+         "sel": "L2",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "efecto: inversión por planta y por millón de pares de capacidad; capital depreciado al 10% anual"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Charitable Contributions"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "$ ",
+        {
+         "sel": "L3",
+         "dis": false
+        },
+        " total, o ",
+        {
+         "sel": "L4",
+         "dis": false
+        },
+        " of pretax profit"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "efecto: deducible; va en Other Expense del estado de resultados"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Ethics Training / Enforcement"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "efecto: +$400k al año en gastos administrativos"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Improved Working Conditions — Cafeteria and On-Site Child Care Facilities for Plant Employees"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "efecto: inversión única de $2.5 millones y +$600k al año por planta; +100 pares por obrero (una vez)"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Improved Working Conditions — Additional Safety Equipment and Improved Lighting / Ventilation"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "efecto: inversión única de $3.0 millones y +$500k al año por planta; +100 pares por obrero (una vez)"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Institution of a Supplier Code of Conduct"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "sel": "L1",
+         "dis": false
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "efecto: +$750k al año por planta"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Cash Outlays for Corporate Social Responsibility and Citizenship in Year 12"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Total Cash Outlays ($000s) ",
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Per Pair Sold ($ per pair) ",
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Company CSRC Efforts Table",
+   "ancho": 7,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Company CSRC Efforts"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 7"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 8"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 9"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 10"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 11"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Recycled Boxing / Packaging"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Energy Efficiency Initiatives ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Charitable Contributions ($000s)"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Ethics Training / Enforcement"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Improved Working Conditions"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Facilities"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Safety/Lighting"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Supplier Code of Conduct"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Total Cash Outlays"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Thousands of $"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "$ Per Unit Sold"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Industry 60 CSRC Cash Outlays Table",
+   "ancho": 4,
+   "filas": [
+    {
+     "h": true,
+     "c": [
+      {
+       "s": 2,
+       "p": [
+        "Industry 60 CSRC Cash Outlays"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 10"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "Year 11"
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "Thousands of $"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "High"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Average"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Low"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [
+        "$ Per Unit Sold"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        "High"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Average"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "c": [
+      {
+       "s": 1,
+       "p": [],
+       "pad": true
+      },
+      {
+       "s": 1,
+       "p": [
+        "Low"
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      },
+      {
+       "s": 1,
+       "p": [
+        {
+         "v": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,29 +1,29 @@
 // Lógica de escenarios sobre un almacén tipo Netlify Blobs (un blob por escenario).
 import { randomUUID } from 'node:crypto';
 import { leerCookie, verificarToken } from './sesion.js';
-import { json, error } from './http.js';
+import { json, error, comprobarEscritura, leerTextoLimitado } from './http.js';
+import { validarDecisiones as validarEsquema } from '../../src/escenarios/decisiones.js';
 
 export const TOPE_DECISIONES_BYTES = 200 * 1024;
 export const TOPE_CUERPO_BYTES = 256 * 1024;
 export const MAX_NOMBRE = 80;
 export const MAX_AUTOR = 60;
+// Tope aproximado: se cuenta con una lectura de la lista antes de crear, así que dos creaciones simultáneas pueden pasarse por poco.
 export const MAX_ESCENARIOS = 500;
-const ID = /^[0-9a-f-]{36}$/;
+const ID = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/; // UUID v4 completo
 const PREFIJO = 'escenario/';
+const REINTENTOS_FORZAR = 5;
 
 const esObjeto = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const texto = (v, max) => (typeof v === 'string' && v.trim() && v.trim().length <= max ? v.trim() : null);
 const bytes = (s) => Buffer.byteLength(s, 'utf8');
+const versionDe = (e) => (Number.isInteger(e?.version) ? e.version : 0);
 
 function resumen({ decisiones, ...resto }) { return resto; }
 
 async function leerCuerpo(request) {
-  const tipo = request.headers.get('content-type') || '';
-  if (!tipo.toLowerCase().startsWith('application/json')) return { fallo: error(415, 'Se esperaba application/json.') };
-  const declarado = Number(request.headers.get('content-length'));
-  if (declarado > TOPE_CUERPO_BYTES) return { fallo: error(413, 'Solicitud demasiado grande.') };
-  const t = await request.text();
-  if (bytes(t) > TOPE_CUERPO_BYTES) return { fallo: error(413, 'Solicitud demasiado grande.') };
+  const { texto: t, fallo } = await leerTextoLimitado(request, TOPE_CUERPO_BYTES);
+  if (fallo) return { fallo };
   try {
     const d = JSON.parse(t);
     if (!esObjeto(d)) throw new Error();
@@ -36,6 +36,8 @@ function validarDecisiones(d) {
   if (bytes(JSON.stringify(d)) > TOPE_DECISIONES_BYTES) {
     return error(413, `Las decisiones superan el tope de ${TOPE_DECISIONES_BYTES / 1024} KB.`);
   }
+  const r = validarEsquema(d);
+  if (!r.ok) return error(400, `Decisiones no válidas: ${r.errores.slice(0, 5).join('; ')}`, { errores: r.errores });
   return null;
 }
 
@@ -50,8 +52,8 @@ export async function manejarEscenarios(request, { env, almacen, ahora = () => n
   const metodo = request.method;
   const mutante = metodo !== 'GET';
   if (mutante) {
-    const origen = request.headers.get('origin');
-    if (origen && origen !== url.origin) return error(403, 'Origen no permitido.');
+    const malo = comprobarEscritura(request);
+    if (malo) return malo;
   }
 
   const m = url.pathname.replace(/\/+$/, '').match(/^\/api\/escenarios(?:\/([^/]+)(\/duplicar)?)?$/);
@@ -59,7 +61,8 @@ export async function manejarEscenarios(request, { env, almacen, ahora = () => n
   const [, id, duplicar] = m;
   if (id !== undefined && !ID.test(id)) return error(400, 'Identificador no válido.');
   const leer = async (i) => almacen.get(PREFIJO + i, { type: 'json' });
-  const guardar = (e) => almacen.setJSON(PREFIJO + e.id, e);
+  const leerConEtag = async (i) => almacen.getWithMetadata(PREFIJO + i, { type: 'json' });
+  const crear = (e) => almacen.setJSON(PREFIJO + e.id, e, { onlyIfNew: true });
   const marca = () => ahora().toISOString();
 
   // Lista
@@ -84,19 +87,29 @@ export async function manejarEscenarios(request, { env, almacen, ahora = () => n
       const { blobs } = await almacen.list({ prefix: PREFIJO });
       if (blobs.length >= MAX_ESCENARIOS) return error(409, 'Se alcanzó el máximo de escenarios. Borre alguno.');
       const t = marca();
-      const nuevo = { id: randomUUID(), nombre, autor, creado: t, actualizado: t, anio: 12, decisiones: datos.decisiones };
-      await guardar(nuevo);
+      const nuevo = { id: randomUUID(), nombre, autor, creado: t, actualizado: t, version: 1, anio: 12, decisiones: datos.decisiones };
+      await crear(nuevo);
       return json(201, nuevo);
     }
     if (typeof datos.id !== 'string' || !ID.test(datos.id)) return error(400, 'Identificador no válido.');
-    const actual = await leer(datos.id);
-    if (!actual) return error(404, 'El escenario ya no existe.');
-    if (datos.forzar !== true && datos.actualizado !== actual.actualizado) {
-      return error(409, 'El escenario cambió desde que lo abrió.', { actual });
+    // Guardado con escritura condicional (ETag): si otra persona guardó entre la lectura y la escritura, la escritura no se hace.
+    for (let intento = 0; intento < REINTENTOS_FORZAR; intento++) {
+      const leido = await leerConEtag(datos.id);
+      const actual = leido?.data;
+      if (!actual) return error(404, 'El escenario ya no existe.');
+      if (!leido.etag) return error(500, 'El almacén no devolvió ETag; no se puede guardar con seguridad.');
+      if (datos.forzar !== true && datos.version !== versionDe(actual)) {
+        return error(409, 'El escenario cambió desde que lo abrió.', { actual });
+      }
+      const nuevo = { ...actual, nombre, autor, actualizado: marca(), version: versionDe(actual) + 1, decisiones: datos.decisiones };
+      const r = await almacen.setJSON(PREFIJO + datos.id, nuevo, { onlyIfMatch: leido.etag });
+      if (r.modified) return json(200, nuevo);
+      if (datos.forzar !== true) {
+        const ahoraGuardado = await leer(datos.id);
+        return ahoraGuardado ? error(409, 'El escenario cambió desde que lo abrió.', { actual: ahoraGuardado }) : error(404, 'El escenario ya no existe.');
+      }
     }
-    const nuevo = { ...actual, nombre, autor, actualizado: marca(), decisiones: datos.decisiones };
-    await guardar(nuevo);
-    return json(200, nuevo);
+    return error(409, 'El escenario está recibiendo muchos cambios a la vez. Intente de nuevo.');
   }
   if (!id) return error(405, 'Método no permitido.', {}, { allow: 'GET, POST' });
 
@@ -114,8 +127,8 @@ export async function manejarEscenarios(request, { env, almacen, ahora = () => n
     if (!autor) return error(400, `El autor es obligatorio (máximo ${MAX_AUTOR} caracteres).`);
     if (!nombre) return error(400, `El nombre no es válido (máximo ${MAX_NOMBRE} caracteres).`);
     const t = marca();
-    const copia = { id: randomUUID(), nombre, autor, creado: t, actualizado: t, anio: origen.anio, decisiones: origen.decisiones };
-    await guardar(copia);
+    const copia = { id: randomUUID(), nombre, autor, creado: t, actualizado: t, version: 1, anio: origen.anio, decisiones: origen.decisiones };
+    await crear(copia);
     return json(201, copia);
   }
 

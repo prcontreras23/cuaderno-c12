@@ -424,7 +424,7 @@
     "superior": 12.62
    },
    "descuentoMaterialesBP": {
-    "valor": 0.00799,
+    "valor": 0.007994,
     "origen": "calibrada: costo de materiales por par 8.5313 en N.A. y A-P (34,407/4,033 y 36,249/4,249) frente a 8.600 sin descuento; la pantalla muestra Std -0.05 / Sup -0.10 (≈0.8%). La fórmula con el BP acumulado no se conoce.",
     "estimado": true
    },
@@ -448,7 +448,7 @@
     "valor": {
      "na": 3278,
      "ea": 0,
-     "ap": 4212,
+     "ap": 4211.5,
      "la": 0
     },
     "origen": "calibrada: mantenimiento de marca de la captura (2,962 y 3,813) ÷ su participación en pares; coincide con el costo por par de marca privada 27.72 / 24.00.",
@@ -457,6 +457,16 @@
    "depreciacion": {
     "espacio": 0.025,
     "equipo": 0.1
+   },
+   "factorDepreciacionMarcaPrivada": {
+    "valor": {
+     "na": 0.996,
+     "ea": 1,
+     "ap": 1.0042,
+     "la": 1
+    },
+    "origen": "calibrada con Y11 (COR): la marca privada cargó 998 de 10,400 (N.A.) y 818 de 8,610 (A-P) de la depreciación, un poco distinto a su participación en pares (9.635% y 9.461%). Factor = participación observada ÷ participación en pares.",
+    "estimado": true
    },
    "costoEquipo": {
     "nuevo": 20,
@@ -486,12 +496,8 @@
    "espacioMinimoConstruccion": 0
   },
   "logistica": {
-   "fletePorParDestino": {
-    "na": 1,
-    "ea": 2,
-    "ap": 1,
-    "la": 2
-   },
+   "fleteMismaRegion": 1,
+   "fleteEntreRegiones": 2,
    "arancelPorParDestino": {
     "na": null,
     "ea": 6,
@@ -549,18 +555,6 @@
    }
   },
   "marcaPrivada": {
-   "fletePorPar": {
-    "na": 1,
-    "ea": 2,
-    "ap": 1,
-    "la": 2
-   },
-   "arancelPorPar": {
-    "na": 0,
-    "ea": 6,
-    "ap": 0,
-    "la": 10
-   },
    "empaquePorPar": 1,
    "minimoSQ": 3,
    "descuentoMinimoVsMayoreo": 10,
@@ -1641,7 +1635,7 @@
    },
    "volumenInternetRegional": {
     "na": 2253,
-    "ea": 1912,
+    "ea": 2144,
     "ap": 1769,
     "la": 1661
    },

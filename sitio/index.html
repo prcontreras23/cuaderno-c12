@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Práctica BSG — Año 12</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilos/app.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="encabezado-texto">
+      <strong>Práctica BSG — Año 12</strong>
+      <span class="aviso-herramienta"> · Herramienta de práctica del equipo. No es el simulador oficial.</span>
+    </div>
+    <div class="barra-escenarios" id="barra-escenarios" hidden>
+      <span class="escenario-actual" id="escenario-actual">Sin guardar</span>
+      <button type="button" data-acc="abrir">Abrir</button>
+      <button type="button" data-acc="guardar">Guardar</button>
+      <button type="button" data-acc="guardar-como">Guardar como…</button>
+      <button type="button" data-acc="duplicar">Duplicar</button>
+      <button type="button" data-acc="comparar">Comparar</button>
+      <button type="button" data-acc="borrar">Borrar</button>
+      <button type="button" data-acc="restablecer" title="Vuelve a las decisiones guardadas en BSG el 1 dic 2026">Restablecer</button>
+      <button type="button" data-acc="ayuda">Ayuda</button>
+      <button type="button" data-acc="salir">Salir</button>
+    </div>
+  </header>
+
+  <section class="proyecciones" id="proyecciones" aria-label="Year 12 Projections" hidden>
+    <div class="proy-titulo">Year 12 Projections</div>
+    <div class="proy-celdas" id="proy-celdas"></div>
+  </section>
+
+  <div class="cuerpo" id="cuerpo" hidden>
+    <nav class="lateral" id="lateral" aria-label="Pantallas de decisiones"></nav>
+    <main class="principal">
+      <h1 id="titulo-pantalla"></h1>
+      <div class="avisos" id="avisos" hidden></div>
+      <div id="pantalla" class="pantalla"></div>
+    </main>
+    <aside class="ayuda-casilla" id="ayuda-casilla" aria-live="polite">
+      <div class="ayuda-vacia">Seleccione una casilla para ver su ayuda.</div>
+    </aside>
+  </div>
+
+  <section class="entrada" id="entrada" hidden>
+    <form id="form-entrada" class="tarjeta">
+      <h1>Práctica BSG — Año 12</h1>
+      <p>Herramienta de práctica del equipo. No es el simulador oficial.</p>
+      <label for="clave">Clave del equipo</label>
+      <input id="clave" name="clave" type="password" autocomplete="current-password" required>
+      <button type="submit">Entrar</button>
+      <p class="error" id="error-entrada" role="alert"></p>
+    </form>
+  </section>
+
+  <p class="cargando" id="cargando">Cargando…</p>
+  <dialog id="dialogo"></dialog>
+  <noscript><p class="cargando">Esta herramienta necesita JavaScript.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
