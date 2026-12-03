@@ -7,3 +7,4 @@ node_modules/
 .env.local
 sitio/motor/
 sitio/escenarios/
+!.env.example
