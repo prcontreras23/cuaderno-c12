@@ -7,7 +7,7 @@ Réplica web de práctica de The Business Strategy Game (bsg-online.com) para el
 
 - Lo trabajan cinco personas del equipo, cada una con su computadora y su propio Claude. Francis Contreras es el dueño del repo y de Netlify. Co-gerentes en BSG: Orlando Bonilla y Aline Sierra.
 - La partida va por el **Año 12**. Cierre de decisiones: **9 dic 2026, 9:00 p. m.**
-- Repo privado `prcontreras23/cuaderno-c12`. Se mantuvo privado porque las capturas muestran la estrategia de la Compañía A. El nombre no lleva «BSG» a propósito.
+- Repo **público** `prcontreras23/cuaderno-c12` (Francis lo hizo público el 2 dic 2026). Todo lo que se sube lo puede ver cualquiera, también las compañías rivales de la Industria 60: nunca subir claves, contraseñas, correos ni teléfonos. El nombre no lleva «BSG» a propósito.
 - Este repo es la fuente de las notas de BSG (antes estaban en el vault de Obsidian «Maestría AI»).
 
 ## Reglas duras
