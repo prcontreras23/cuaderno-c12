@@ -4,6 +4,8 @@ Herramienta de práctica del equipo de la Compañía A (maestría ADEN, Industri
 
 - `PLAN.md` — plan del proyecto y fases.
 - `notas/` — notas de la materia y de las fuentes (antes en Obsidian).
+- `GUIA.md` — cómo entrar y trabajar con Claude (empieza aquí).
+- `proyecto-claude-ai/` — instrucciones para el proyecto de claude.ai.
 - `notas/excel/` — hojas de cálculo del Año 11 (sirven por sus fórmulas; los datos están viejos).
 - `datos/y11/crudo/`, `datos/y12/crudo/` — capturas de las pantallas, en texto.
 - `src/`, `netlify/`, `pruebas/` — código de la página y sus pruebas.

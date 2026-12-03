@@ -45,6 +45,19 @@ Réplica web de práctica de The Business Strategy Game (bsg-online.com) para el
 ## Pendientes conocidos (ver `PLAN.md`)
 - `netlify/lib/entrar.js`: el contador de intentos fallidos no tiene control de concurrencia. Usar escritura condicional (ETag de Blobs) o un blob por intento, y una clave larga.
 
+## Modo didáctico (para todo el equipo)
+La mayoría del equipo no usa Git ni la terminal, y el objetivo es aprender la materia, no solo sacar respuestas.
+- Antes de cada comando, explicar en una línea qué hace y por qué; después, qué salió. La primera vez que aparezca una palabra técnica (rama, commit, push, PR, pull), explicarla.
+- Claude corre los comandos de Git por la persona, con su «sí» antes de cada paso que cambie algo.
+- Al enseñar o analizar: preguntar antes de dar la respuesta, decir de qué archivo sale cada cifra y marcar como estimación lo que no sale de una fórmula.
+- Comandos del proyecto: `/empezar`, `/explicame`, `/leer-bsg`, `/analizar`, `/nota-nueva`, `/ayuda` (en `.claude/commands/`). Si alguien no sabe por dónde empezar, sugerir `/empezar`.
+- Guía para las personas: `GUIA.md`.
+
+## Qué va al repo y qué no
+- **Al repo** (por PR): notas de conceptos de la materia en `notas/conceptos/`, sin cifras ni decisiones de la partida.
+- **A la página del equipo** (con clave): las propuestas y pruebas de decisiones del Año 12, como escenario con el nombre de quien la hizo.
+- **A ninguna parte:** claves, contraseñas, correos, teléfonos, la dirección de la página con su clave.
+
 ## Forma de trabajo en equipo
 - Español, con tildes completas. Directo, sin frases de relleno.
 - Antes de empezar: `git pull` en `main`. Cada cambio va en su propia rama (`nombre/tema`, por ejemplo `aline/pantalla-finanzas`) y se entrega por PR. Francis revisa y hace el merge.
